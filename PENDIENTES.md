@@ -41,11 +41,46 @@ de lo que de verdad importa en descubrimiento de fármacos.
 
 ## P2 — Validación externa con inhibidores aprobados por la FDA
 
-**Estado:** sin empezar. Pendiente de localizar el archivo Excel.
+**Estado:** script listo (`scripts/validacion_fda.py`), falta ejecutarlo con red.
 
-Moléculas reales, aprobadas, que el modelo no vio nunca. Es la prueba honesta.
-Hay que mapear cada fármaco a su SMILES y comprobar cuáles ya estaban en
-`dataset_modelado.parquet` (hay que excluirlas del test externo).
+**La tabla ya estaba en el repo:**
+`quinasas/FDA-approved-small-molecule-PKIs_12-05-25(PKI properties-2025).csv`
+— 101 inhibidores de quinasa aprobados, compilados por Robert Roskoski Jr.
+(Blue Ridge Institute for Medical Research), actualizada a diciembre de 2025.
+Separador `;`, decimal con coma, y una fila de cortesía antes de la cabecera real.
+
+**De los 101, nueve tienen EGFR entre sus dianas primarias:**
+Afatinib (9.33), Erlotinib (9.50), Gefitinib (9.30), Lapatinib (9.00),
+Dacomitinib (8.70), Sunvozertinib (8.89), Osimertinib (8.15), Lazertinib (7.99),
+Mobcertinib (7.22). El número entre paréntesis es el pKi tabulado.
+
+```{warning}
+**Trampa del filtrado: `VEGFR` contiene `EGFR` como subcadena.** Un filtro
+ingenuo por `contains("EGFR")` cuela diez inhibidores de VEGFR —axitinib,
+pazopanib, sorafenib, sunitinib, vandetanib y compañía— que son de otra quinasa
+y arruinarían la validación. El script usa `(?<!V)EGFR` para excluirlos.
+```
+
+**Dos avisos metodológicos:**
+
+1. **La tabla trae pKi, no pIC50.** Son escalas distintas (cap. 02). Por eso la
+   métrica principal es la **correlación de rangos de Spearman**: se comprueba si
+   el modelo *ordena* bien los fármacos, no si acierta el valor absoluto. Un RMSE
+   entre pIC50 predicho y pKi tabulado no sería interpretable.
+2. **Varios de estos fármacos están en ChEMBL** y por tanto pueden haber caído en
+   el conjunto de entrenamiento. El script marca cada uno como `EN ENTRENAMIENTO`
+   / `en test externo` / `nunca vista`, y calcula la correlación por separado para
+   las no vistas. Sin esa distinción la validación no sería externa.
+
+**Cómo ejecutarlo** (necesita red, que el entorno de Claude no tiene):
+
+```
+python scripts/validacion_fda.py
+```
+
+Pide los SMILES a ChEMBL por nombre y los cachea en `quinasas/smiles_fda.csv`.
+Si algún fármaco no aparece —los más recientes como sunvozertinib o zongertinib
+pueden faltar—, basta añadir su SMILES a mano en ese CSV y volver a ejecutar.
 
 ---
 
