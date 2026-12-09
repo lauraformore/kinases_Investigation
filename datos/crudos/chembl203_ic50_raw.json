@@ -1,0 +1,29 @@
+{
+  "archivo": "chembl203_ic50_raw.csv",
+  "descargado_utc": "2026-12-09T17:38:27+00:00",
+  "servidor": "https://wwwdev.ebi.ac.uk",
+  "chembl_db_version": "ChEMBL_38",
+  "chembl_release_date": "2026-11-23",
+  "target_chembl_id": "CHEMBL203",
+  "standard_type": "IC50",
+  "filas": 26582,
+  "columnas": [
+    "molecule_chembl_id",
+    "canonical_smiles",
+    "standard_type",
+    "standard_relation",
+    "standard_value",
+    "standard_units",
+    "pchembl_value",
+    "assay_chembl_id",
+    "assay_type",
+    "assay_description",
+    "target_chembl_id",
+    "target_organism",
+    "data_validity_comment",
+    "potential_duplicate",
+    "document_chembl_id",
+    "bao_label"
+  ],
+  "campos_ausentes": []
+}

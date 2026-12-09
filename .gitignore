@@ -6,6 +6,8 @@ jupyter_execute/
 # Datos (pesados; se regeneran con los notebooks)
 datos/crudos/*
 !datos/crudos/.gitkeep
+# ...pero la procedencia si se versiona: es lo que hace citable el CSV
+!datos/crudos/*.json
 datos/procesados/*
 !datos/procesados/.gitkeep
 

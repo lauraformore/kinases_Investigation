@@ -37,7 +37,11 @@ ensayo, no del paciente.
 
 7. ESTADO
 [x] Decision de alcance escrita
-[ ] Descarga de datos crudos  -> datos/crudos/chembl203_ic50_raw.csv
+[x] Descarga de datos crudos  -> datos/crudos/chembl203_ic50_raw.csv
+    26582 registros IC50, 14767 moleculas unicas, ChEMBL_38.
+    Procedencia completa en datos/crudos/chembl203_ic50_raw.json.
+    El CSV no se versiona (17 MB); se regenera con:
+        python scripts/descargar_chembl.py
 [ ] Limpieza (cap. 03) y EDA (cap. 04)
 [ ] Representacion (cap. 05)
 [ ] Modelado (cap. 06)
