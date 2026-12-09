@@ -10,10 +10,20 @@ datos/crudos/*
 !datos/crudos/*.json
 datos/procesados/*
 !datos/procesados/.gitkeep
+# ...pero los resultados pequenos si se versionan: son el registro del trabajo
+!datos/procesados/trazabilidad.csv
+!datos/procesados/resumen_cv.csv
+!datos/procesados/resultados_cv.csv
+!datos/procesados/busqueda_hp.csv
+!datos/procesados/metricas_test.json
+!datos/procesados/fragmentos_top.csv
+!datos/procesados/shap_importancias.csv
 
 # Modelos entrenados
 modelos/*
 !modelos/.gitkeep
+# ...pero la ficha del modelo final si: dice que hiperparametros lo definen
+!modelos/modelo_final.json
 *.joblib
 *.pkl
 *.pt

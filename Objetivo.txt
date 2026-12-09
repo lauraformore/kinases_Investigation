@@ -25,8 +25,19 @@ introduce ruido que ningun modelo corrige. Si en el futuro se quiere
 usar pKi, va como tarea separada o como modelo multi-task.
 
 5. VALIDACION
-  Interna : validacion cruzada agrupada por esqueleto (scaffold split).
+  Interna : TEST EXTERNO (15%, 1139 cmpds / 436 scaffolds) apartado y no
+            tocado hasta el capitulo 07.
+            DESARROLLO (85%, 6290 cmpds / 2307 scaffolds) con GroupKFold(5)
+            agrupado por esqueleto de Murcko, folds balanceados por tamano
+            (1258 compuestos cada uno).
             Nunca split aleatorio: infla el R2 por analogos casi gemelos.
+            El scaffold dominante (4-anilinoquinazolina, 452 cmpds, familia
+            de gefitinib/erlotinib/lapatinib) va a DESARROLLO y rota dentro
+            de la CV: en el fold 0 actua como test, en los otros 4 como train.
+            Implementado en scripts/hacer_split.py -> split.parquet.
+  Metrica : RMSE objetivo < 0.7. Techo irreducible ~0.25 (ruido experimental
+            medido: rango intra-compuesto mediano de 0.24 unidades log).
+            Se reporta siempre scaffold split Y split aleatorio lado a lado.
   Externa : inhibidores de quinasa aprobados por la FDA (archivo Excel),
             moleculas que el modelo no vio en entrenamiento.
 
@@ -42,8 +53,23 @@ ensayo, no del paciente.
     Procedencia completa en datos/crudos/chembl203_ic50_raw.json.
     El CSV no se versiona (17 MB); se regenera con:
         python scripts/descargar_chembl.py
-[ ] Limpieza (cap. 03) y EDA (cap. 04)
-[ ] Representacion (cap. 05)
-[ ] Modelado (cap. 06)
-[ ] Evaluacion (cap. 07)
-[ ] Interpretabilidad (cap. 08)
+[x] Limpieza (cap. 03) -> datos/procesados/dataset_modelado.parquet (7 429 moleculas)
+[x] EDA (cap. 04) - hallazgos en PENDIENTES.md / cap. 06
+[x] Particion de datos -> datos/procesados/split.parquet
+[x] Representacion (cap. 05) -> X_fp.npy (7429x2008) + X_desc.parquet (160 desc)
+[x] Modelado (cap. 06) -> XGBoost ajustado, RMSE 0.839+-0.032 (scaffold CV)
+    28 configs probadas. Ensamble descartado (+0.001, no compensa).
+    modelos/modelo_final.joblib + modelo_final.json
+[x] Evaluacion (cap. 07) - TEST EXTERNO CONSUMIDO 2026-12-09
+    RMSE 0.809 | MAE 0.607 | R2 0.586 | Spearman 0.775 (n=1139)
+    Mejor que la CV (0.839): el modelo final se entreno con mas datos.
+    NO VOLVER A USAR EL TEST PARA DECIDIR NADA.
+[x] Interpretabilidad (cap. 08) - SHAP nativo de XGBoost (pred_contribs)
+    57% del impacto en fingerprints, 43% en descriptores.
+    Fragmentos top traducidos en datos/procesados/fragmentos_top.csv
+[x] Conclusiones (cap. 09) redactadas con las cifras reales
+
+8. PENDIENTES REGISTRADOS  (ver PENDIENTES.md)
+P1 - Modelo multi-task con los 7 582 registros de ensayo celular,
+     reservados en datos/procesados/celulares.parquet.
+P2 - Validacion externa con inhibidores aprobados por la FDA.

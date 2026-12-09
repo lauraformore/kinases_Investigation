@@ -20,7 +20,7 @@ bibtex_bibfiles:
   - referencias.bib
 
 repository:
-  url: https://github.com/lauraformore/Quinazas_Investigation
+  url: https://github.com/lauraformore/kinases_Investigation
   path_to_book: .
   branch: main
 

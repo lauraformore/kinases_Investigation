@@ -1,0 +1,15 @@
+paso,registros,moleculas
+0. crudo ChEMBL,26582,14767
+1. solo bioquimico (celulares apartados),19000,11182
+2. assay_type = B,18433,11096
+"3. relation = '='  (fuera >, <, >=)",14081,8511
+4. unidades en nM,14032,8470
+5. sin data_validity_comment,13872,8393
+6. IC50 en rango plausible,13871,8392
+7. pIC50 recalculado y en rango,13871,8392
+8. con SMILES,13862,8383
+9. estructura estandarizada,13862,8383
+10. solo elementos organicos comunes,13862,8383
+11. peso molecular 150-900 Da,13580,8300
+12. sin duplicados conflictivos,9949,7442
+13. una fila por molecula,7429,7429

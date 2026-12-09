@@ -1,0 +1,16 @@
+bit,shap_abs_medio,shap_medio,direccion,presente_en_pct_test,fragmento,radio
+1452,0.1301,0.0244,sube potencia,85.8,cnc,1
+1357,0.0826,0.0284,sube potencia,61.7,cc(c)c,1
+690,0.0674,0.0237,sube potencia,24.1,[C@H]Nc,1
+489,0.0384,-0.0036,baja potencia,47.2,ccc(Nc)c(c)O,2
+959,0.0344,0.0001,sube potencia,16.0,C=CC,1
+228,0.0316,0.0163,sube potencia,21.7,[C@H]Nc(cc)cc,2
+1367,0.0292,-0.0006,baja potencia,35.2,cc(N)ncn,2
+1581,0.0288,0.0002,sube potencia,29.6,cc(N)cc(c)Cl,2
+875,0.0273,0.0082,sube potencia,91.1,ccc,1
+1060,0.0272,0.006,sube potencia,22.5,CNC,1
+1226,0.0216,0.0028,sube potencia,29.1,cc(c)ncn,2
+1152,0.02,0.0001,sube potencia,86.1,N,0
+291,0.0196,0.0139,sube potencia,25.2,cc(c)N[C@@H](c)C,2
+329,0.0177,-0.0006,baja potencia,32.8,ccc(cc)Nc,2
+322,0.0171,0.0035,sube potencia,12.3,cc(c)O,1
