@@ -1,0 +1,45 @@
+OBJETIVO DEL PROYECTO — Kinases Investigation
+Decidido el 2026-12-09. Este archivo cierra la discusión de alcance.
+
+------------------------------------------------------------
+1. PREGUNTA
+Dada la estructura quimica de una molecula (SMILES), predecir su
+potencia inhibitoria frente a una quinasa diana concreta.
+
+2. DIANA
+EGFR humano  —  ChEMBL target ID: CHEMBL203
+Justificacion: diana oncologica real, con el mayor volumen de datos
+publicos de IC50 en ChEMBL y con inhibidores aprobados por la FDA que
+permiten una validacion externa honesta.
+
+3. TAREA
+Regresion supervisada.
+  Entrada  x : SMILES -> fingerprints (ECFP4) + descriptores RDKit
+  Salida   y : pIC50  (escala continua, tipicamente 4-11)
+
+4. VARIABLE OBJETIVO
+pIC50 = -log10(IC50 en molar).
+Se usa UNICAMENTE pIC50. No se mezcla con pKi ni pKd en la misma
+columna: son escalas parientes pero no intercambiables, y mezclarlas
+introduce ruido que ningun modelo corrige. Si en el futuro se quiere
+usar pKi, va como tarea separada o como modelo multi-task.
+
+5. VALIDACION
+  Interna : validacion cruzada agrupada por esqueleto (scaffold split).
+            Nunca split aleatorio: infla el R2 por analogos casi gemelos.
+  Externa : inhibidores de quinasa aprobados por la FDA (archivo Excel),
+            moleculas que el modelo no vio en entrenamiento.
+
+6. LO QUE ESTE PROYECTO NO HACE
+No predice diagnostico de cancer en pacientes. No hay pacientes en los
+datos. El pIC50 es una propiedad de la molecula medida en tubo de
+ensayo, no del paciente.
+
+7. ESTADO
+[x] Decision de alcance escrita
+[ ] Descarga de datos crudos  -> datos/crudos/chembl203_ic50_raw.csv
+[ ] Limpieza (cap. 03) y EDA (cap. 04)
+[ ] Representacion (cap. 05)
+[ ] Modelado (cap. 06)
+[ ] Evaluacion (cap. 07)
+[ ] Interpretabilidad (cap. 08)

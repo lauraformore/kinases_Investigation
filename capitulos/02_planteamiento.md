@@ -92,3 +92,28 @@ Se recomienda empezar con **una sola quinasa bien poblada en ChEMBL**, para evit
 | VEGFR2 (KDR) | CHEMBL279 | ~8 000 | Angiogénesis |
 
 La elección se cierra en el [capítulo 3](03_datos).
+
+## Decisión operativa (2026-12-09)
+
+Para cerrar el alcance y poder empezar a trabajar con datos, se fijan tres
+decisiones. Quedan también registradas en `Objetivo.txt` en la raíz del
+proyecto.
+
+| Decisión | Valor | Por qué |
+|---|---|---|
+| **Diana** | EGFR humano — `CHEMBL203` | Diana oncológica real, es la quinasa con más datos públicos de IC50 en ChEMBL, y tiene inhibidores aprobados por la FDA que permiten validación externa. |
+| **Variable objetivo** | `pIC50` únicamente | No se mezcla con pKi ni pKd. Son escalas parientes pero no intercambiables; mezclarlas mete ruido que ningún modelo corrige. |
+| **Validación externa** | Inhibidores de quinasa aprobados por la FDA (hoja Excel) | Moléculas reales que el modelo no vio en entrenamiento. Es la prueba honesta de si el modelo sirve para priorizar compuestos. |
+
+```{note}
+**pIC50 y pKi no son la misma columna.** El IC50 depende de las condiciones del
+ensayo (sobre todo de la concentración de ATP, que compite con el inhibidor por
+el mismo sitio); el Ki es una constante de afinidad que intenta ser independiente
+de esas condiciones. Para una misma molécula los dos valores suelen correlacionar,
+pero el desplazamiento entre ellos varía de ensayo en ensayo. Apilarlos en una sola
+columna `y` añade varianza que no proviene de la química de la molécula.
+```
+
+Si más adelante se quiere aprovechar también los datos de Ki, la vía correcta es
+un modelo **multi-task** (una cabeza por tipo de medida) o un modelo separado,
+no la concatenación de ambas en el mismo objetivo.
