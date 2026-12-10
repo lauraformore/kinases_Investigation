@@ -24,11 +24,21 @@ modelos/                     modelos entrenados (no se versionan)
 
 ## Puesta en marcha
 
+Con Anaconda (recomendado; RDKit se instala mejor desde conda-forge):
+
 ```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+conda env create -f environment.yml
+conda activate kinases
+python -m ipykernel install --user --name kinases --display-name "Python (kinases)"
 ```
+
+Si conda se queja de los Términos de Servicio de los canales `defaults` de Anaconda,
+aceptarlos (`conda tos accept ...`, el comando exacto aparece en el error) o quitar
+`defaults` de la configuración (`conda config --remove channels defaults`); el ambiente
+solo usa `conda-forge`. En los notebooks, elegir el kernel **Python (kinases)**.
+
+Alternativa con pip: `pip install -r requirements.txt` (RDKit y shap pueden dar más
+problemas en Windows).
 
 ## Compilar el libro
 

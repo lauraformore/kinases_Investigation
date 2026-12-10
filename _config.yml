@@ -6,9 +6,10 @@ copyright: "2026"
 only_build_toc_files: true
 
 execute:
-  # 'off' mientras los notebooks dependan de datos aún no descargados.
-  # Cambiar a 'auto' cuando datos/procesados/ esté poblado.
-  execute_notebooks: "off"
+  # 'cache' desde que datos/procesados/ está poblado (2026-12-09). Los notebooks
+  # se ejecutan al compilar, así que el libro publicado lleva tablas y figuras.
+  # Requiere tener los datos en local: se regeneran con los scripts de scripts/.
+  execute_notebooks: "cache"
   timeout: 300
   allow_errors: false
 

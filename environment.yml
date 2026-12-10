@@ -1,0 +1,48 @@
+# Ambiente conda del proyecto.
+#   conda env create -f environment.yml
+#   conda activate kinases
+#   python -m ipykernel install --user --name kinases --display-name "Python (kinases)"
+name: kinases
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+
+  # Libro (jupyter-book 2.x cambia el formato de _config.yml/_toc.yml)
+  - jupyter-book>=1.0,<2
+  - sphinxcontrib-bibtex>=2.6
+  - jupyterlab
+  - ipykernel
+  - ipywidgets   # barras de progreso de shap/tqdm sin avisos
+
+  # Núcleo científico
+  - numpy>=1.26
+  - pandas>=2.1
+  - scipy>=1.11
+  - matplotlib>=3.8
+  - seaborn>=0.13
+  - pyarrow>=14.0
+  - requests
+
+  # Cheminformática
+  - rdkit>=2024.03.1
+  - chembl_webresource_client>=0.10.9
+
+  # Álgebra lineal: OpenBLAS en vez de MKL. Con MKL, scipy.linalg cierra Python
+  # (error Windows 0xc06d007f) en cuanto shap carga el OpenMP de LLVM.
+  - libblas=*=*openblas
+
+  # Machine learning (variantes CPU: conda-forge elige las CUDA por defecto)
+  # Versiones fijas: modelos/modelo_final.joblib se guardó con xgboost 3.2.0 y
+  # scikit-learn 1.7.2. Con xgboost 3.4.2 el mismo pickle predice distinto
+  # (RMSE test 0.820 en vez de 0.809). Cambiarlas exige reentrenar el modelo.
+  - scikit-learn=1.7.2
+  - xgboost=3.2.0=cpu*
+  - py-xgboost=3.2.0=cpu*
+  - libxgboost=3.2.0=cpu*
+  - lightgbm>=4.3
+  # conda exige version exacta si se da build string, y shap no tiene
+  # variantes cpu/cuda: va sin pin de build.
+  - shap>=0.45
+  - joblib>=1.3
+  - umap-learn>=0.5
