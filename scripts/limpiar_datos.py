@@ -187,6 +187,9 @@ print(f"  scaffolds unicos: {agg['scaffold'].nunique()}")
 
 # ------------------------------------------------------------- 15. guardar
 agg.to_parquet(PROC / "dataset_modelado.parquet", index=False)
+# El CSV es una copia del parquet (1.8 MB) que NINGUN script lee: esta solo para
+# poder abrir el dataset en Excel o mirarlo con `head`. Si molesta, se puede
+# borrar esta linea sin romper nada del pipeline.
 agg.to_csv(PROC / "dataset_modelado.csv", index=False)
 celulares.to_parquet(PROC / "celulares.parquet", index=False)
 pd.DataFrame(traza).to_csv(PROC / "trazabilidad.csv", index=False)

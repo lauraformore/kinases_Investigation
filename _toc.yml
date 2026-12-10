@@ -18,4 +18,8 @@ parts:
   - caption: Cierre
     chapters:
       - file: capitulos/09_conclusiones
+  - caption: Material de apoyo
+    chapters:
+      - file: capitulos/10_glosario
       - file: referencias
+      - file: LICENCIA

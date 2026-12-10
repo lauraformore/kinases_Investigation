@@ -5,12 +5,32 @@ copyright: "2026"
 
 only_build_toc_files: true
 
+# Lo que Sphinx no debe mirar siquiera. only_build_toc_files ya evita que se
+# publiquen, pero sin esto los escanea igual y avisa de ficheros huérfanos.
+exclude_patterns:
+  - _build
+  - .jupyter_cache
+  - jupyter_execute
+  - datos
+  - modelos
+  - figuras
+  - quinasas
+  - scripts
+  - README.md
+  - PENDIENTES.md
+  - Objetivo.txt
+  - .venv
+
 execute:
   # 'cache' desde que datos/procesados/ está poblado (2026-12-09). Los notebooks
   # se ejecutan al compilar, así que el libro publicado lleva tablas y figuras.
   # Requiere tener los datos en local: se regeneran con los scripts de scripts/.
   execute_notebooks: "cache"
-  timeout: 300
+  # 20 min por notebook. El 08 calcula importancia por permutación sobre 2 168
+  # variables: con 300 s no llegaba.
+  timeout: 1200
+  # Un notebook que falla debe romper la compilación. Si no, el libro se publica
+  # con huecos donde deberían estar los resultados y nadie se entera.
   allow_errors: false
 
 latex:
@@ -32,3 +52,7 @@ html:
 sphinx:
   config:
     language: es
+    # Sin esto, un fallo de ejecución sale como "error en la celda 7" y hay que
+    # adivinar; con esto sale el traceback entero en el log de compilación.
+    nb_execution_show_tb: true
+    bibtex_reference_style: author_year

@@ -26,7 +26,6 @@ dependencies:
 
   # Cheminformática
   - rdkit>=2024.03.1
-  - chembl_webresource_client>=0.10.9
 
   # Álgebra lineal: OpenBLAS en vez de MKL. Con MKL, scipy.linalg cierra Python
   # (error Windows 0xc06d007f) en cuanto shap carga el OpenMP de LLVM.

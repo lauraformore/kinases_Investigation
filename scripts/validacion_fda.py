@@ -43,14 +43,23 @@ d["Drug"] = d.Drug.str.strip()
 d["pKi"] = pd.to_numeric(d["pKi"].astype(str).str.replace(",", "."), errors="coerce")
 
 patron = re.compile(r"(?<!V)EGFR|ERBB\s*1|HER1", re.I)
-fda = d[d["Primary targets"].astype(str).apply(lambda s: bool(patron.search(s)))].copy()
+# fillna ANTES del astype: desde pandas 3.0 astype(str) deja los ausentes como
+# NaN (float) en vez de convertirlos al literal "nan", y re.search revienta.
+_dianas = d["Primary targets"].fillna("").astype(str)
+fda = d[_dianas.apply(lambda s: bool(patron.search(s)))].copy()
 fda = fda.dropna(subset=["pKi"])
 print(f"Inhibidores de EGFR aprobados por la FDA con pKi: {len(fda)}")
 print("  " + ", ".join(fda.Drug))
 
 # --------------------------------------------------- 2. obtener SMILES
-def smiles_de_chembl(nombre):
-    url = "https://www.ebi.ac.uk/chembl/api/data/molecule/search.json"
+# La lista de servidores y el failover viven en descargar_chembl.py, para no
+# tener dos sitios donde actualizar la direccion de la API.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from descargar_chembl import elegir_host, RUTA_API   # noqa: E402
+
+
+def smiles_de_chembl(host, nombre):
+    url = f"{host}{RUTA_API}/molecule/search.json"
     try:
         r = requests.get(url, params={"q": nombre, "limit": 5}, timeout=30)
         if r.status_code != 200:
@@ -69,9 +78,11 @@ if CACHE.exists():
     print(f"\nSMILES leidos de {CACHE.name}")
 else:
     cache = {}
+    print()
+    host, _ = elegir_host()
     print("\nPidiendo SMILES a ChEMBL...")
     for n in fda.Drug:
-        cache[n] = smiles_de_chembl(n)
+        cache[n] = smiles_de_chembl(host, n)
         print(f"  {n:<16} {'ok' if cache[n] else 'NO ENCONTRADO'}")
         time.sleep(0.3)
     pd.DataFrame({"Drug": list(cache), "smiles": list(cache.values())}).to_csv(CACHE, index=False)

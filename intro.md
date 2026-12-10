@@ -33,10 +33,13 @@ El [capítulo 2](capitulos/02_planteamiento) desarrolla esto y propone el plante
 3. **Datos** — origen (ChEMBL), curación, criterios de inclusión.
 4. **Análisis exploratorio** — distribuciones, espacio químico, sesgos.
 5. **Representación molecular** — fingerprints, descriptores.
-6. **Modelado** — baseline, Random Forest, gradient boosting, redes de grafos.
+6. **Modelado** — baseline, Ridge, Random Forest, XGBoost y LightGBM; y por qué
+   la red de grafos se descartó en lugar de hacerse.
 7. **Evaluación** — scaffold split, métricas, aplicabilidad del modelo.
 8. **Interpretabilidad** — SHAP, qué fragmentos empujan la predicción.
 9. **Conclusiones** — qué se aprendió y qué quedaría por hacer.
+10. **Glosario** — los términos de química y de aprendizaje automático que se
+    cruzan en el texto, incluidos los que significan cosas distintas en cada campo.
 
 ## Cómo compilar
 

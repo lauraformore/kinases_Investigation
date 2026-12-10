@@ -1,6 +1,11 @@
+# Instalación con pip. Preferible environment.yml (conda): RDKit y shap dan
+# menos problemas desde conda-forge, sobre todo en Windows.
+
 # Libro
-jupyter-book>=1.0
+jupyter-book>=1.0,<2      # la 2.x cambia el formato de _config.yml y _toc.yml
 sphinxcontrib-bibtex>=2.6
+ipykernel
+ipywidgets
 
 # Núcleo científico
 numpy>=1.26
@@ -9,14 +14,17 @@ scipy>=1.11
 matplotlib>=3.8
 seaborn>=0.13
 pyarrow>=14.0
+requests
 
 # Cheminformática
 rdkit>=2024.3.1
-chembl-webresource-client>=0.10.9
 
 # Machine learning
-scikit-learn>=1.4
-xgboost>=2.0
+# VERSIONES FIJAS, no acotadas: modelos/modelo_final.joblib se serializó con
+# estas. Con xgboost 3.4.2 el mismo pickle predice distinto (RMSE de test 0.820
+# en vez de 0.809). Cambiarlas obliga a reentrenar con scripts/resumen_y_final.py.
+scikit-learn==1.7.2
+xgboost==3.2.0
 lightgbm>=4.3
 shap>=0.45
 joblib>=1.3

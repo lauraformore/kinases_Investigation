@@ -19,6 +19,12 @@ datos/procesados/*
 !datos/procesados/fragmentos_top.csv
 !datos/procesados/shap_importancias.csv
 
+# Figuras: las generan scripts/evaluar.py e interpretar.py. El libro no las usa
+# (los notebooks dibujan las suyas al ejecutarse), así que son salida reproducible
+# y no se versionan.
+figuras/*
+!figuras/.gitkeep
+
 # Modelos entrenados
 modelos/*
 !modelos/.gitkeep
