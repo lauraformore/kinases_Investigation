@@ -187,10 +187,23 @@ precisamente el motivo para no apoyarse en ella.
 3. **Una sola diana.** No dice nada sobre selectividad ni sobre el perfil del
    compuesto frente al resto del quinoma.
 
-4. **Ruido de ensayo irreducible.** Los datos mezclan laboratorios, condiciones y
-   concentraciones de ATP. Se descartaron 852 moléculas cuyas medidas discrepaban
-   en más de 1 unidad log; del resto, 0.24 unidades de desacuerdo mediano son
-   ruido que ningún modelo puede atravesar.
+4. **Ruido de ensayo irreducible, y probablemente subestimado.** Los datos mezclan
+   laboratorios, condiciones y concentraciones de ATP. Se descartaron 852 moléculas
+   cuyas medidas discrepaban en más de 1 unidad log; del resto, 0.24 unidades de
+   desacuerdo mediano son ruido que ningún modelo puede atravesar.
+
+   Esa cifra de 0.24 es un **suelo optimista**. El filtro de duplicados mide la
+   discrepancia como rango (máximo menos mínimo), que crece con el número de
+   medidas, así que elimina sistemáticamente los compuestos más estudiados: entre
+   los supervivientes el máximo de medidas por molécula es **8**, y los cinco
+   inhibidores de EGFR aprobados por la FDA —con entre 74 y 224 medidas cada uno—
+   quedaron todos fuera. El ruido real del dominio es mayor que el que se mide
+   sobre los supervivientes. Registrado como **P4** en `PENDIENTES.md`; ver también
+   el capítulo 3.
+
+   Esto cambia además la lectura de la validación externa del capítulo 7: los siete
+   fármacos aprobados no son moléculas que el modelo no haya visto por ser química
+   nueva, sino moléculas que este filtro expulsó del conjunto.
 
 5. **Sesgo de publicación.** ChEMBL sobre-representa compuestos activos: la
    mediana de pIC50 del conjunto es 7.20 y solo el 5.7 % cae por debajo de 5. El

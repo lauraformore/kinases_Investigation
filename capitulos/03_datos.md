@@ -187,8 +187,52 @@ cap. 9).
 
 El filtro de duplicados elimina además **852 moléculas** cuyas medidas discrepaban
 en más de 1 unidad log entre laboratorios. De las que sobreviven, la discrepancia
-mediana es de 0.238 unidades: esa cifra es el techo de precisión del proyecto y se
-analiza en el capítulo 4.
+mediana es de 0.238 unidades: esa cifra se analiza en el capítulo 4.
+```
+
+```{admonition} Problema abierto: este filtro expulsa a los compuestos mejor estudiados
+:class: warning
+
+El criterio mide la discrepancia como **rango**, es decir, máximo menos mínimo. El
+rango **crece con el número de medidas**: con dos valores rara vez supera 1 unidad
+log, con doscientos la supera casi siempre, aunque la mayoría estén de acuerdo y
+solo haya un par de valores extremos.
+
+La consecuencia se puede comprobar en los datos crudos. Los inhibidores de EGFR
+aprobados por la FDA son los compuestos más medidos de ChEMBL, y **ninguno
+sobrevive a este filtro**:
+
+| Fármaco | Medidas útiles | Rango pIC50 | |
+|---|---:|---|---|
+| Gefitinib | 224 | 4.64 – 10.00 | descartado |
+| Osimertinib | 220 | 4.77 – 10.70 | descartado |
+| Erlotinib | 179 | 4.04 – 10.54 | descartado |
+| Afatinib | 105 | 5.85 – 10.21 | descartado |
+| Lapatinib | 74 | 4.10 – 10.22 | descartado |
+
+Entre las 7 429 moléculas que quedan, el máximo de `n_medidas` es **8**. Todo lo
+medido más veces desapareció.
+
+**Qué consecuencias tiene, en orden de gravedad:**
+
+1. El techo de ruido del capítulo 4 (0.238) está **sesgado a la baja**: se calcula
+   sobre los supervivientes, que lo son precisamente por tener poca dispersión.
+2. El conjunto excluye por construcción los compuestos de referencia de la diana,
+   que son los que un químico esperaría ver.
+3. La validación externa con fármacos de la FDA (cap. 7) es externa por accidente:
+   esos fármacos no faltan por ser química nueva, sino porque este filtro los sacó.
+
+**Qué habría que hacer.** Sustituir el rango por una dispersión que no dependa del
+número de medidas —desviación típica, rango intercuartílico o desviación absoluta
+mediana— y fijar el umbral sobre ella. Es un cambio de una línea en
+`scripts/limpiar_datos.py`, pero obliga a rehacer el pipeline entero y todas las
+cifras de este libro, así que queda registrado como **P4** en `PENDIENTES.md` a la
+espera de decisión.
+
+El filtro **no está mal por descartar datos contradictorios**: un compuesto cuyas
+medidas van de 4.0 a 10.5 es genuinamente problemático, y promediarlo produciría un
+valor que no significa nada. Lo que está mal es el estadístico elegido, que
+confunde «medidas contradictorias» con «medido muchas veces».
 ```
 
 Sin esta tabla no es posible auditar el estudio ni reproducirlo.

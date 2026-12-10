@@ -70,6 +70,18 @@ ensayo, no del paciente.
 [x] Conclusiones (cap. 09) redactadas con las cifras reales
 
 8. PENDIENTES REGISTRADOS  (ver PENDIENTES.md)
-P1 - Modelo multi-task con los 7 582 registros de ensayo celular,
-     reservados en datos/procesados/celulares.parquet.
-P2 - Validacion externa con inhibidores aprobados por la FDA.
+P1 - Modelo multi-task con los registros de ensayo celular, reservados en
+     datos/procesados/celulares.parquet.  ABIERTA
+P2 - Validacion externa con inhibidores aprobados por la FDA.  HECHA, resultado
+     no concluyente (n=7, Spearman 0.36, p=0.43). Faltan los SMILES de
+     mobcertinib y sunvozertinib para llegar a 9.
+P3 - Terminar las licencias.  ABIERTA, bloquea publicar el repo.
+P4 - El filtro de duplicados usa el RANGO (max-min), que crece con el numero de
+     medidas, y expulsa a los compuestos mas estudiados: ningun inhibidor de
+     EGFR aprobado por la FDA sobrevive (gefitinib 224 medidas, osimertinib 220,
+     erlotinib 179, afatinib 105, lapatinib 74). Entre los supervivientes el
+     maximo de n_medidas es 8.  ABIERTA, DECISION PENDIENTE.
+     Consecuencia: el techo de ruido de 0.238 (cap. 4) esta sesgado a la baja.
+     Opcion A = cambiar a una dispersion robusta y rehacer todo el pipeline.
+     Opcion B = dejarlo y documentarlo (es lo que esta hecho ahora).
+     Documentado en los capitulos 3, 4 y 9.
