@@ -27,22 +27,22 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
-    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=9c3e77be" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
+  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
 
     <script src="../_static/documentation_options.js?v=78d55cf8"></script>
     <script src="../_static/doctools.js?v=9a2dae69"></script>
@@ -50,19 +50,20 @@
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
     <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
-    <script>let toggleHintShow = 'Haz clic para mostrar';</script>
-    <script>let toggleHintHide = 'Haz clic para ocultar';</script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../_static/togglebutton.js?v=b8b12719"></script>
+    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
     <script src="../_static/translations.js?v=d190bf04"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'capitulos/07_evaluacion';</script>
-    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Índice" href="../genindex.html" />
     <link rel="search" title="Búsqueda" href="../search.html" />
     <link rel="next" title="Interpretabilidad" href="08_interpretabilidad.html" />
@@ -70,26 +71,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="es"/>
   <meta name="docsearch:version" content="" />
-  
-    
-    <script src="../_static/searchtools.js"></script>
-    <script src="../_static/language_data.js"></script>
-    <script src="../searchindex.js"></script>
-  
   </head>
-  <body data-default-mode="">
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
-
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
-  
-  
-  
+
   
   <dialog id="pst-search-dialog">
     
@@ -115,51 +110,7 @@
 </div>
 
   
-    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
-<div class="bd-header__inner bd-page-width">
-  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navegación del sitio">
-    <span class="fa-solid fa-bars"></span>
-  </button>
-  
-  
-  <div class="col-lg-9 navbar-header-items">
-    
-    
-    <div class="navbar-header-items__end">
-      
-        <div class="navbar-item navbar-persistent--container">
-          
-
-<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
- <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Búsqueda</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-</button>
-        </div>
-      
-      
-    </div>
-    
-  </div>
-  
-  
-    <div class="navbar-persistent--mobile">
-
-<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
- <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Búsqueda</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-</button>
-    </div>
-  
-
-  
-    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="En esta página">
-      <span class="fa-solid fa-outdent"></span>
-    </button>
-  
-</div>
-
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
     </header>
   
 
@@ -234,7 +185,12 @@
 <p aria-level="2" class="caption" role="heading"><span class="caption-text">Cierre</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="09_conclusiones.html">Conclusiones</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Material de apoyo</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="10_glosario.html">Glosario</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../referencias.html">Bibliografía</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../LICENCIA.html">Licencias y procedencia del material</a></li>
 </ul>
 
     </div>
@@ -294,7 +250,7 @@
       
       
       
-      <li><a href="https://github.com/lauraformore/Quinazas_Investigation" target="_blank"
+      <li><a href="https://github.com/lauraformore/kinases_Investigation" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Repositorio de origen"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -311,7 +267,7 @@
       
       
       
-      <li><a href="https://github.com/lauraformore/Quinazas_Investigation/issues/new?title=Issue%20on%20page%20%2Fcapitulos/07_evaluacion.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/lauraformore/kinases_Investigation/issues/new?title=Issue%20on%20page%20%2Fcapitulos/07_evaluacion.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Abrir un problema"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -426,11 +382,12 @@
                 <h2> Contenido </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="pst-show_toc_level nav section-nav flex-column">
+                <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#metricas-globales">Métricas globales</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#predicho-frente-a-observado">Predicho frente a observado</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dominio-de-aplicabilidad">Dominio de aplicabilidad</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#comparacion-con-particion-aleatoria">Comparación con partición aleatoria</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validacion-externa-con-inhibidores-aprobados-por-la-fda">Validación externa con inhibidores aprobados por la FDA</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#peores-predicciones">Peores predicciones</a></li>
 </ul>
             </nav>
@@ -450,7 +407,7 @@ responde a: ¿cuánto se equivoca el modelo, dónde se equivoca, y para qué mol
 puede confiar en él?</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">joblib</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
@@ -459,20 +416,29 @@ puede confiar en él?</p>
 <span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">mean_squared_error</span><span class="p">,</span> <span class="n">mean_absolute_error</span><span class="p">,</span> <span class="n">r2_score</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">scipy.stats</span><span class="w"> </span><span class="kn">import</span> <span class="n">spearmanr</span><span class="p">,</span> <span class="n">pearsonr</span>
 
-<span class="n">sns</span><span class="o">.</span><span class="n">set_theme</span><span class="p">(</span><span class="n">style</span><span class="o">=</span><span class="s2">&quot;whitegrid&quot;</span><span class="p">)</span>
-<span class="n">datos</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">&quot;../datos/procesados&quot;</span><span class="p">)</span>
+<span class="n">sns</span><span class="o">.</span><span class="n">set_theme</span><span class="p">(</span><span class="n">style</span><span class="o">=</span><span class="s2">"whitegrid"</span><span class="p">)</span>
+<span class="n">datos</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s2">"../datos/procesados"</span><span class="p">)</span>
 
-<span class="n">paquete</span> <span class="o">=</span> <span class="n">joblib</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s2">&quot;../modelos/modelo_final.joblib&quot;</span><span class="p">)</span>
-<span class="n">modelo</span><span class="p">,</span> <span class="n">scaler</span><span class="p">,</span> <span class="n">idx_te</span> <span class="o">=</span> <span class="n">paquete</span><span class="p">[</span><span class="s2">&quot;modelo&quot;</span><span class="p">],</span> <span class="n">paquete</span><span class="p">[</span><span class="s2">&quot;scaler&quot;</span><span class="p">],</span> <span class="n">paquete</span><span class="p">[</span><span class="s2">&quot;idx_test&quot;</span><span class="p">]</span>
+<span class="n">paquete</span> <span class="o">=</span> <span class="n">joblib</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s2">"../modelos/modelo_final.joblib"</span><span class="p">)</span>
+<span class="n">modelo</span><span class="p">,</span> <span class="n">scaler</span> <span class="o">=</span> <span class="n">paquete</span><span class="p">[</span><span class="s2">"modelo"</span><span class="p">],</span> <span class="n">paquete</span><span class="p">[</span><span class="s2">"scaler"</span><span class="p">]</span>
 
-<span class="n">X_fp</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">datos</span> <span class="o">/</span> <span class="s2">&quot;X_fp.npy&quot;</span><span class="p">)</span>
-<span class="n">X_desc</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">datos</span> <span class="o">/</span> <span class="s2">&quot;X_desc.parquet&quot;</span><span class="p">)</span>
-<span class="n">meta</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">datos</span> <span class="o">/</span> <span class="s2">&quot;y_meta.parquet&quot;</span><span class="p">)</span>
+<span class="n">X_fp</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">datos</span> <span class="o">/</span> <span class="s2">"X_fp.npy"</span><span class="p">)</span>
+<span class="n">X_desc</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">datos</span> <span class="o">/</span> <span class="s2">"X_desc.parquet"</span><span class="p">)</span>
+<span class="n">meta</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_parquet</span><span class="p">(</span><span class="n">datos</span> <span class="o">/</span> <span class="s2">"meta.parquet"</span><span class="p">)</span>
 
-<span class="n">X</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">hstack</span><span class="p">([</span><span class="n">X_fp</span><span class="p">,</span> <span class="n">scaler</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">X_desc</span><span class="p">)])</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">)</span>
-<span class="n">X_te</span><span class="p">,</span> <span class="n">y_te</span> <span class="o">=</span> <span class="n">X</span><span class="p">[</span><span class="n">idx_te</span><span class="p">],</span> <span class="n">meta</span><span class="p">[</span><span class="s2">&quot;pic50&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()[</span><span class="n">idx_te</span><span class="p">]</span>
+<span class="n">es_test</span> <span class="o">=</span> <span class="p">(</span><span class="n">meta</span><span class="p">[</span><span class="s2">"particion"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"test"</span><span class="p">)</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+<span class="n">es_dev</span> <span class="o">=</span> <span class="o">~</span><span class="n">es_test</span>
+
+<span class="n">X_te</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">hstack</span><span class="p">([</span><span class="n">X_fp</span><span class="p">[</span><span class="n">es_test</span><span class="p">],</span>
+                  <span class="n">scaler</span><span class="o">.</span><span class="n">transform</span><span class="p">(</span><span class="n">X_desc</span><span class="p">[</span><span class="n">es_test</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">))])</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">)</span>
+<span class="n">y_te</span> <span class="o">=</span> <span class="n">meta</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">es_test</span><span class="p">,</span> <span class="s2">"pic50"</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
 <span class="n">y_pred</span> <span class="o">=</span> <span class="n">modelo</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">X_te</span><span class="p">)</span>
 <span class="nb">len</span><span class="p">(</span><span class="n">y_te</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>1139
 </pre></div>
 </div>
 </div>
@@ -481,22 +447,86 @@ puede confiar en él?</p>
 <h2>Métricas globales<a class="headerlink" href="#metricas-globales" title="Link to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">rmse</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mean_squared_error</span><span class="p">(</span><span class="n">y_te</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">))</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">rmse</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mean_squared_error</span><span class="p">(</span><span class="n">y_te</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">))</span>
 <span class="n">mae</span> <span class="o">=</span> <span class="n">mean_absolute_error</span><span class="p">(</span><span class="n">y_te</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">)</span>
 <span class="n">r2</span> <span class="o">=</span> <span class="n">r2_score</span><span class="p">(</span><span class="n">y_te</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">)</span>
 <span class="n">rho</span> <span class="o">=</span> <span class="n">spearmanr</span><span class="p">(</span><span class="n">y_te</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">)</span><span class="o">.</span><span class="n">statistic</span>
 <span class="n">r_p</span> <span class="o">=</span> <span class="n">pearsonr</span><span class="p">(</span><span class="n">y_te</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">)</span><span class="o">.</span><span class="n">statistic</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;RMSE      </span><span class="si">{</span><span class="n">rmse</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> unidades log&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;MAE       </span><span class="si">{</span><span class="n">mae</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;R²        </span><span class="si">{</span><span class="n">r2</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Spearman  </span><span class="si">{</span><span class="n">rho</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Pearson   </span><span class="si">{</span><span class="n">r_p</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">% predicciones con error &lt; 0,5 log: </span><span class="si">{</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">y_te</span><span class="o">-</span><span class="n">y_pred</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">0.5</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;% predicciones con error &lt; 1,0 log: </span><span class="si">{</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">y_te</span><span class="o">-</span><span class="n">y_pred</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">1.0</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"RMSE      </span><span class="si">{</span><span class="n">rmse</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> unidades log"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"MAE       </span><span class="si">{</span><span class="n">mae</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"R²        </span><span class="si">{</span><span class="n">r2</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Spearman  </span><span class="si">{</span><span class="n">rho</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Pearson   </span><span class="si">{</span><span class="n">r_p</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">% predicciones con error &lt; 0,5 log: </span><span class="si">{</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">y_te</span><span class="o">-</span><span class="n">y_pred</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">0.5</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"% predicciones con error &lt; 1,0 log: </span><span class="si">{</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">y_te</span><span class="o">-</span><span class="n">y_pred</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mf">1.0</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="c1"># las cifras deben coincidir con las registradas por scripts/evaluar.py</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="n">registradas</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="n">datos</span> <span class="o">/</span> <span class="s2">"metricas_test.json"</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">RMSE registrado en metricas_test.json: </span><span class="si">{</span><span class="n">registradas</span><span class="p">[</span><span class="s1">'RMSE'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>RMSE      0.776 unidades log
+MAE       0.583
+R²        0.619
+Spearman  0.782
+Pearson   0.789
+
+% predicciones con error &lt; 0,5 log: 55.1%
+% predicciones con error &lt; 1,0 log: 82.1%
+
+RMSE registrado en metricas_test.json: 0.776
+</pre></div>
+</div>
+</div>
+</div>
+<div class="important admonition">
+<p class="admonition-title">El resultado del proyecto</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Métrica</p></th>
+<th class="head"><p>Valor</p></th>
+<th class="head"><p>Umbral del cap. 2</p></th>
+<th class="head"><p></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>RMSE</p></td>
+<td><p><strong>0.776</strong>  (IC 95 % [0.708, 0.852])</p></td>
+<td><p>&lt; 0.8</p></td>
+<td><p>el valor sí, el intervalo no</p></td>
+</tr>
+<tr class="row-odd"><td><p>MAE</p></td>
+<td><p>0.583</p></td>
+<td><p>—</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p><span class="math notranslate nohighlight">\(R^2\)</span></p></td>
+<td><p><strong>0.619</strong>  (IC 95 % [0.515, 0.692])</p></td>
+<td><p>&gt; 0.5</p></td>
+<td><p>cumple</p></td>
+</tr>
+<tr class="row-odd"><td><p>Spearman ρ</p></td>
+<td><p><strong>0.782</strong>  (IC 95 % [0.714, 0.827])</p></td>
+<td><p>&gt; 0.7</p></td>
+<td><p>cumple</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Dos de los tres umbrales se cumplen. El RMSE se queda a <strong>0.009</strong> del objetivo, una
+diferencia muy por debajo de la variabilidad entre folds (±0.032). Decir que «se
+cumplió» sería maquillar; decir que «se falló» sería exagerar. El modelo aterrizó
+justo en el umbral.</p>
+<p><strong>El test salió mejor que la validación cruzada</strong> (0.776 frente a 0.849), y eso
+tiene explicación: el modelo final se entrenó con los 6 290 compuestos de
+desarrollo, mientras que en cada fold de la CV solo veía 5 032. Más datos, menos
+error. No es fuga: estas 1 139 moléculas nunca entraron en ningún entrenamiento.</p>
+<p>Contra el techo medido en el capítulo 4 (RMSE irreducible ≈ 0.25), el modelo está
+a unas <strong>3.2 veces</strong> del ruido experimental.</p>
 </div>
 <p>Un error de 0,5 unidades log significa un factor ~3 en la concentración; un error de
 1,0 significa un factor 10. Para priorizar compuestos a sintetizar, un RMSE de 0,7 con
@@ -506,27 +536,30 @@ buena correlación de rangos ya es útil.</p>
 <h2>Predicho frente a observado<a class="headerlink" href="#predicho-frente-a-observado" title="Link to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">13</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">13</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
 
 <span class="n">lim</span> <span class="o">=</span> <span class="p">[</span><span class="nb">min</span><span class="p">(</span><span class="n">y_te</span><span class="o">.</span><span class="n">min</span><span class="p">(),</span> <span class="n">y_pred</span><span class="o">.</span><span class="n">min</span><span class="p">())</span> <span class="o">-</span> <span class="mf">0.3</span><span class="p">,</span> <span class="nb">max</span><span class="p">(</span><span class="n">y_te</span><span class="o">.</span><span class="n">max</span><span class="p">(),</span> <span class="n">y_pred</span><span class="o">.</span><span class="n">max</span><span class="p">())</span> <span class="o">+</span> <span class="mf">0.3</span><span class="p">]</span>
 <span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">y_te</span><span class="p">,</span> <span class="n">y_pred</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">14</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
-<span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">lim</span><span class="p">,</span> <span class="n">lim</span><span class="p">,</span> <span class="s2">&quot;k--&quot;</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;y = x&quot;</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">lim</span><span class="p">,</span> <span class="n">lim</span><span class="p">,</span> <span class="s2">"k--"</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"y = x"</span><span class="p">)</span>
 <span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">fill_between</span><span class="p">(</span><span class="n">lim</span><span class="p">,</span> <span class="p">[</span><span class="n">v</span><span class="o">-</span><span class="mi">1</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">lim</span><span class="p">],</span> <span class="p">[</span><span class="n">v</span><span class="o">+</span><span class="mi">1</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">lim</span><span class="p">],</span>
-                     <span class="n">color</span><span class="o">=</span><span class="s2">&quot;gray&quot;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.12</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;±1 log&quot;</span><span class="p">)</span>
-<span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;pIC50 observado&quot;</span><span class="p">)</span>
-<span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;pIC50 predicho&quot;</span><span class="p">)</span>
-<span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Test (scaffold split) — R² = </span><span class="si">{</span><span class="n">r2</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+                     <span class="n">color</span><span class="o">=</span><span class="s2">"gray"</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.12</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">"±1 log"</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"pIC50 observado"</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"pIC50 predicho"</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Test (scaffold split) — R² = </span><span class="si">{</span><span class="n">r2</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 <span class="n">axes</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
 
 <span class="n">residuos</span> <span class="o">=</span> <span class="n">y_te</span> <span class="o">-</span> <span class="n">y_pred</span>
 <span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">y_pred</span><span class="p">,</span> <span class="n">residuos</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">14</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
-<span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">&quot;k&quot;</span><span class="p">,</span> <span class="n">ls</span><span class="o">=</span><span class="s2">&quot;--&quot;</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
-<span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">&quot;pIC50 predicho&quot;</span><span class="p">)</span>
-<span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">&quot;residuo (obs - pred)&quot;</span><span class="p">)</span>
-<span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">&quot;Residuos&quot;</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">axhline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s2">"k"</span><span class="p">,</span> <span class="n">ls</span><span class="o">=</span><span class="s2">"--"</span><span class="p">,</span> <span class="n">lw</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"pIC50 predicho"</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s2">"residuo (obs - pred)"</span><span class="p">)</span>
+<span class="n">axes</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s2">"Residuos"</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 </pre></div>
 </div>
+</div>
+<div class="cell_output docutils container">
+<img alt="../_images/bd22f2e2b2d340e36d9a71e0695cddc6fb69f2173221f77c0d6442193a528468.png" src="../_images/bd22f2e2b2d340e36d9a71e0695cddc6fb69f2173221f77c0d6442193a528468.png" />
 </div>
 </div>
 <p>Lo que se busca en los residuos:</p>
@@ -539,22 +572,146 @@ reportarlo, porque afecta directamente al cribado de los compuestos más interes
 </ul>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Rendimiento por tramos de potencia</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Rendimiento por tramos de potencia</span>
 <span class="n">tramos</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">cut</span><span class="p">(</span><span class="n">y_te</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">15</span><span class="p">],</span>
-                <span class="n">labels</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;&lt;5&quot;</span><span class="p">,</span> <span class="s2">&quot;5-6&quot;</span><span class="p">,</span> <span class="s2">&quot;6-7&quot;</span><span class="p">,</span> <span class="s2">&quot;7-8&quot;</span><span class="p">,</span> <span class="s2">&quot;8-9&quot;</span><span class="p">,</span> <span class="s2">&quot;&gt;9&quot;</span><span class="p">])</span>
-<span class="n">res</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">&quot;obs&quot;</span><span class="p">:</span> <span class="n">y_te</span><span class="p">,</span> <span class="s2">&quot;pred&quot;</span><span class="p">:</span> <span class="n">y_pred</span><span class="p">,</span> <span class="s2">&quot;tramo&quot;</span><span class="p">:</span> <span class="n">tramos</span><span class="p">})</span>
+                <span class="n">labels</span><span class="o">=</span><span class="p">[</span><span class="s2">"&lt;5"</span><span class="p">,</span> <span class="s2">"5-6"</span><span class="p">,</span> <span class="s2">"6-7"</span><span class="p">,</span> <span class="s2">"7-8"</span><span class="p">,</span> <span class="s2">"8-9"</span><span class="p">,</span> <span class="s2">"&gt;9"</span><span class="p">])</span>
+<span class="n">res</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"obs"</span><span class="p">:</span> <span class="n">y_te</span><span class="p">,</span> <span class="s2">"pred"</span><span class="p">:</span> <span class="n">y_pred</span><span class="p">,</span> <span class="s2">"tramo"</span><span class="p">:</span> <span class="n">tramos</span><span class="p">})</span>
 
-<span class="n">tabla</span> <span class="o">=</span> <span class="n">res</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">&quot;tramo&quot;</span><span class="p">,</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
+<span class="n">tabla</span> <span class="o">=</span> <span class="n">res</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"tramo"</span><span class="p">,</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)[[</span><span class="s2">"obs"</span><span class="p">,</span> <span class="s2">"pred"</span><span class="p">]]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
     <span class="k">lambda</span> <span class="n">g</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span>
-        <span class="s2">&quot;n&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">g</span><span class="p">),</span>
-        <span class="s2">&quot;RMSE&quot;</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mean_squared_error</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s2">&quot;obs&quot;</span><span class="p">],</span> <span class="n">g</span><span class="p">[</span><span class="s2">&quot;pred&quot;</span><span class="p">])),</span>
-        <span class="s2">&quot;sesgo&quot;</span><span class="p">:</span> <span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s2">&quot;pred&quot;</span><span class="p">]</span> <span class="o">-</span> <span class="n">g</span><span class="p">[</span><span class="s2">&quot;obs&quot;</span><span class="p">])</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span>
+        <span class="s2">"n"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">g</span><span class="p">),</span>
+        <span class="s2">"RMSE"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mean_squared_error</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s2">"obs"</span><span class="p">],</span> <span class="n">g</span><span class="p">[</span><span class="s2">"pred"</span><span class="p">])),</span>
+        <span class="s2">"sesgo"</span><span class="p">:</span> <span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s2">"pred"</span><span class="p">]</span> <span class="o">-</span> <span class="n">g</span><span class="p">[</span><span class="s2">"obs"</span><span class="p">])</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span>
     <span class="p">})</span>
 <span class="p">)</span>
 <span class="n">tabla</span>
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>n</th>
+      <th>RMSE</th>
+      <th>sesgo</th>
+    </tr>
+    <tr>
+      <th>tramo</th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>&lt;5</th>
+      <td>73.0</td>
+      <td>1.121381</td>
+      <td>0.967328</td>
+    </tr>
+    <tr>
+      <th>5-6</th>
+      <td>131.0</td>
+      <td>0.936611</td>
+      <td>0.679690</td>
+    </tr>
+    <tr>
+      <th>6-7</th>
+      <td>221.0</td>
+      <td>0.707918</td>
+      <td>0.263201</td>
+    </tr>
+    <tr>
+      <th>7-8</th>
+      <td>335.0</td>
+      <td>0.604366</td>
+      <td>-0.234724</td>
+    </tr>
+    <tr>
+      <th>8-9</th>
+      <td>347.0</td>
+      <td>0.723931</td>
+      <td>-0.500753</td>
+    </tr>
+    <tr>
+      <th>&gt;9</th>
+      <td>32.0</td>
+      <td>1.413874</td>
+      <td>-1.034343</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="warning admonition">
+<p class="admonition-title">Regresión a la media — confirmada y cuantificada</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>pIC50 real</p></th>
+<th class="head"><p>n</p></th>
+<th class="head"><p>sesgo medio</p></th>
+<th class="head"><p>RMSE</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>&lt; 5</p></td>
+<td><p>73</p></td>
+<td><p><strong>+0.967</strong></p></td>
+<td><p>1.121</p></td>
+</tr>
+<tr class="row-odd"><td><p>5 – 6</p></td>
+<td><p>131</p></td>
+<td><p>+0.680</p></td>
+<td><p>0.937</p></td>
+</tr>
+<tr class="row-even"><td><p>6 – 7</p></td>
+<td><p>221</p></td>
+<td><p>+0.263</p></td>
+<td><p>0.708</p></td>
+</tr>
+<tr class="row-odd"><td><p>7 – 8</p></td>
+<td><p>335</p></td>
+<td><p>−0.235</p></td>
+<td><p>0.604</p></td>
+</tr>
+<tr class="row-even"><td><p>8 – 9</p></td>
+<td><p>347</p></td>
+<td><p>−0.501</p></td>
+<td><p>0.724</p></td>
+</tr>
+<tr class="row-odd"><td><p>&gt; 9</p></td>
+<td><p>32</p></td>
+<td><p><strong>−1.034</strong></p></td>
+<td><p>1.414</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>El modelo <strong>aplana los extremos</strong>: infla las moléculas débiles y recorta las muy
+potentes. El sesgo cruza el cero en torno a pIC50 ≈ 7.3, que es justo la mediana
+del conjunto — la firma clásica de la regresión a la media.</p>
+<p>El problema práctico: las moléculas por encima de 9 son las interesantes, y ahí el
+modelo subestima <strong>1.03 unidades de media</strong>. El valor absoluto predicho de un
+compuesto puntero no es de fiar.</p>
+<p>La buena noticia es que <strong>el orden se conserva</strong> (Spearman 0.782). Para la tarea
+declarada —priorizar qué sintetizar— eso es lo que importa. Para estimar la
+potencia real de un candidato concreto, no basta.</p>
 </div>
 </section>
 <section id="dominio-de-aplicabilidad">
@@ -564,49 +721,160 @@ entrenamiento. Se cuantifica con la similitud de Tanimoto al vecino más cercano
 conjunto de entrenamiento.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">rdkit</span><span class="w"> </span><span class="kn">import</span> <span class="n">Chem</span><span class="p">,</span> <span class="n">DataStructs</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">rdkit.Chem</span><span class="w"> </span><span class="kn">import</span> <span class="n">rdFingerprintGenerator</span>
-
-<span class="n">gen</span> <span class="o">=</span> <span class="n">rdFingerprintGenerator</span><span class="o">.</span><span class="n">GetMorganGenerator</span><span class="p">(</span><span class="n">radius</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">fpSize</span><span class="o">=</span><span class="mi">2048</span><span class="p">)</span>
-
-<span class="n">idx_tr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">setdiff1d</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">meta</span><span class="p">)),</span> <span class="n">idx_te</span><span class="p">)</span>
-<span class="n">fp_tr</span> <span class="o">=</span> <span class="p">[</span><span class="n">gen</span><span class="o">.</span><span class="n">GetFingerprint</span><span class="p">(</span><span class="n">Chem</span><span class="o">.</span><span class="n">MolFromSmiles</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
-         <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">meta</span><span class="p">[</span><span class="s2">&quot;smiles&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">idx_tr</span><span class="p">]]</span>
-<span class="n">fp_te</span> <span class="o">=</span> <span class="p">[</span><span class="n">gen</span><span class="o">.</span><span class="n">GetFingerprint</span><span class="p">(</span><span class="n">Chem</span><span class="o">.</span><span class="n">MolFromSmiles</span><span class="p">(</span><span class="n">s</span><span class="p">))</span>
-         <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">meta</span><span class="p">[</span><span class="s2">&quot;smiles&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">idx_te</span><span class="p">]]</span>
-
-<span class="n">sim_max</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="nb">max</span><span class="p">(</span><span class="n">DataStructs</span><span class="o">.</span><span class="n">BulkTanimotoSimilarity</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">fp_tr</span><span class="p">))</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">fp_te</span><span class="p">])</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Similitud de Tanimoto al vecino mas cercano de DESARROLLO (el conjunto con el</span>
+<span class="c1"># que se entreno el modelo final), calculada sobre la matriz de bits.</span>
+<span class="n">A</span> <span class="o">=</span> <span class="n">X_fp</span><span class="p">[</span><span class="n">es_test</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">)</span>
+<span class="n">B</span> <span class="o">=</span> <span class="n">X_fp</span><span class="p">[</span><span class="n">es_dev</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">float32</span><span class="p">)</span>
+<span class="n">inter</span> <span class="o">=</span> <span class="n">A</span> <span class="o">@</span> <span class="n">B</span><span class="o">.</span><span class="n">T</span>
+<span class="n">union</span> <span class="o">=</span> <span class="n">A</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="mi">1</span><span class="p">)[:,</span> <span class="kc">None</span><span class="p">]</span> <span class="o">+</span> <span class="n">B</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="mi">1</span><span class="p">)[</span><span class="kc">None</span><span class="p">,</span> <span class="p">:]</span> <span class="o">-</span> <span class="n">inter</span>
+<span class="n">sim_max</span> <span class="o">=</span> <span class="p">(</span><span class="n">inter</span> <span class="o">/</span> <span class="p">(</span><span class="n">union</span> <span class="o">+</span> <span class="mf">1e-9</span><span class="p">))</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="k">del</span> <span class="n">inter</span><span class="p">,</span> <span class="n">union</span>
 
 <span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">11</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">subplot</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
 <span class="n">sns</span><span class="o">.</span><span class="n">histplot</span><span class="p">(</span><span class="n">sim_max</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="mi">40</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;Tanimoto al vecino más cercano en train&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Distancia al dominio de entrenamiento&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"Tanimoto al vecino más cercano en desarrollo"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Distancia al dominio de entrenamiento"</span><span class="p">)</span>
 
 <span class="n">plt</span><span class="o">.</span><span class="n">subplot</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">sim_max</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">residuos</span><span class="p">),</span> <span class="n">s</span><span class="o">=</span><span class="mi">14</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.5</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">&quot;similitud al vecino más cercano&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">&quot;|error|&quot;</span><span class="p">)</span>
-<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;El error crece al alejarse del dominio&quot;</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s2">"similitud al vecino más cercano"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s2">"|error|"</span><span class="p">)</span>
+<span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"El error crece al alejarse del dominio"</span><span class="p">)</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;correlación similitud vs |error|: </span><span class="si">{</span><span class="n">spearmanr</span><span class="p">(</span><span class="n">sim_max</span><span class="p">,</span><span class="w"> </span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">residuos</span><span class="p">))</span><span class="o">.</span><span class="n">statistic</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"correlación similitud vs |error|: </span><span class="si">{</span><span class="n">spearmanr</span><span class="p">(</span><span class="n">sim_max</span><span class="p">,</span><span class="w"> </span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">residuos</span><span class="p">))</span><span class="o">.</span><span class="n">statistic</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>correlación similitud vs |error|: -0.327
+</pre></div>
+</div>
+<img alt="../_images/4626e2069f26f1c786a43308189c7e39f8a2d14caabdd42687f57031e663e7b6.png" src="../_images/4626e2069f26f1c786a43308189c7e39f8a2d14caabdd42687f57031e663e7b6.png" />
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Error por franja de similitud: base para declarar el dominio de aplicabilidad</span>
-<span class="n">franjas</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">cut</span><span class="p">(</span><span class="n">sim_max</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.3</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.7</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">])</span>
-<span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">&quot;sim&quot;</span><span class="p">:</span> <span class="n">franjas</span><span class="p">,</span> <span class="s2">&quot;obs&quot;</span><span class="p">:</span> <span class="n">y_te</span><span class="p">,</span> <span class="s2">&quot;pred&quot;</span><span class="p">:</span> <span class="n">y_pred</span><span class="p">})</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span>
-    <span class="s2">&quot;sim&quot;</span><span class="p">,</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
-    <span class="k">lambda</span> <span class="n">g</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span><span class="s2">&quot;n&quot;</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">g</span><span class="p">),</span>
-                         <span class="s2">&quot;RMSE&quot;</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mean_squared_error</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s2">&quot;obs&quot;</span><span class="p">],</span> <span class="n">g</span><span class="p">[</span><span class="s2">&quot;pred&quot;</span><span class="p">]))})</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Error por franja de similitud: base para declarar el dominio de aplicabilidad</span>
+<span class="n">franjas</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">cut</span><span class="p">(</span><span class="n">sim_max</span><span class="p">,</span> <span class="n">bins</span><span class="o">=</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mf">0.3</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">,</span> <span class="mf">0.6</span><span class="p">,</span> <span class="mf">1.01</span><span class="p">])</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"sim"</span><span class="p">:</span> <span class="n">franjas</span><span class="p">,</span> <span class="s2">"obs"</span><span class="p">:</span> <span class="n">y_te</span><span class="p">,</span> <span class="s2">"pred"</span><span class="p">:</span> <span class="n">y_pred</span><span class="p">})</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span>
+    <span class="s2">"sim"</span><span class="p">,</span> <span class="n">observed</span><span class="o">=</span><span class="kc">True</span><span class="p">)[[</span><span class="s2">"obs"</span><span class="p">,</span> <span class="s2">"pred"</span><span class="p">]]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span>
+    <span class="k">lambda</span> <span class="n">g</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">({</span><span class="s2">"n"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">g</span><span class="p">),</span>
+                         <span class="s2">"RMSE"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mean_squared_error</span><span class="p">(</span><span class="n">g</span><span class="p">[</span><span class="s2">"obs"</span><span class="p">],</span> <span class="n">g</span><span class="p">[</span><span class="s2">"pred"</span><span class="p">]))})</span>
 <span class="p">)</span>
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>n</th>
+      <th>RMSE</th>
+    </tr>
+    <tr>
+      <th>sim</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>(0.0, 0.3]</th>
+      <td>16.0</td>
+      <td>1.567246</td>
+    </tr>
+    <tr>
+      <th>(0.3, 0.4]</th>
+      <td>22.0</td>
+      <td>1.122035</td>
+    </tr>
+    <tr>
+      <th>(0.4, 0.5]</th>
+      <td>63.0</td>
+      <td>0.926440</td>
+    </tr>
+    <tr>
+      <th>(0.5, 0.6]</th>
+      <td>92.0</td>
+      <td>0.970409</td>
+    </tr>
+    <tr>
+      <th>(0.6, 1.01]</th>
+      <td>946.0</td>
+      <td>0.710797</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="important admonition">
+<p class="admonition-title">Dominio de aplicabilidad — el resultado más útil del capítulo</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Tanimoto al vecino más cercano</p></th>
+<th class="head"><p>n</p></th>
+<th class="head"><p>RMSE</p></th>
+<th class="head"><p>MAE</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>&lt; 0.30 (lejos)</p></td>
+<td><p>16</p></td>
+<td><p>1.567</p></td>
+<td><p>1.227</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.30 – 0.40</p></td>
+<td><p>22</p></td>
+<td><p>1.122</p></td>
+<td><p>0.993</p></td>
+</tr>
+<tr class="row-even"><td><p>0.40 – 0.50</p></td>
+<td><p>63</p></td>
+<td><p>0.926</p></td>
+<td><p>0.735</p></td>
+</tr>
+<tr class="row-odd"><td><p>0.50 – 0.60</p></td>
+<td><p>92</p></td>
+<td><p>0.970</p></td>
+<td><p>0.851</p></td>
+</tr>
+<tr class="row-even"><td><p>&gt; 0.60 (cerca)</p></td>
+<td><p>946</p></td>
+<td><p><strong>0.711</strong></p></td>
+<td><p>0.526</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>El contraste entre extremos es grande: las 16 moléculas más lejanas tienen <strong>más
+del doble de RMSE</strong> que las 946 cercanas. Pero las bandas intermedias <strong>no están
+ordenadas</strong> (0.926 en la 0.40–0.50 frente a 0.970 en la 0.50–0.60), y con 63 y 92
+moléculas ese desorden es ruido de muestreo. La tabla sirve para separar «cerca» de
+«lejos», no como escala fina de fiabilidad.</p>
+<p>Esto convierte una limitación en una herramienta: cada predicción futura puede ir
+acompañada de su similitud máxima al conjunto de entrenamiento y, con ella, de una
+expectativa de error calibrada con datos reales en vez de una advertencia genérica.</p>
+<p><strong>Regla práctica:</strong> por debajo de Tanimoto 0.5 la predicción no debería usarse para
+decidir una síntesis. Conviene notar que el 83.1 % del test cae en la banda
+cercana, así que el modelo opera casi siempre en su zona cómoda — lo cual también
+significa que la cifra global de 0.776 está dominada por esa banda.</p>
 </div>
 <div class="admonition tip">
 <p class="admonition-title">Truco</p>
@@ -621,57 +889,555 @@ Es la diferencia entre un modelo usable y un número sin contexto.</p>
 aleatoria, y es un punto fuerte del trabajo, no una debilidad.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">train_test_split</span>
-<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.base</span><span class="w"> </span><span class="kn">import</span> <span class="n">clone</span>
-
-<span class="n">y_all</span> <span class="o">=</span> <span class="n">meta</span><span class="p">[</span><span class="s2">&quot;pic50&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
-<span class="n">Xa_tr</span><span class="p">,</span> <span class="n">Xa_te</span><span class="p">,</span> <span class="n">ya_tr</span><span class="p">,</span> <span class="n">ya_te</span> <span class="o">=</span> <span class="n">train_test_split</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">y_all</span><span class="p">,</span> <span class="n">test_size</span><span class="o">=</span><span class="mf">0.15</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
-
-<span class="n">m_rand</span> <span class="o">=</span> <span class="n">clone</span><span class="p">(</span><span class="n">modelo</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">Xa_tr</span><span class="p">,</span> <span class="n">ya_tr</span><span class="p">)</span>
-<span class="n">pred_rand</span> <span class="o">=</span> <span class="n">m_rand</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">Xa_te</span><span class="p">)</span>
-
-<span class="n">comp</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span>
-    <span class="p">{</span><span class="s2">&quot;partición&quot;</span><span class="p">:</span> <span class="s2">&quot;scaffold (honesta)&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;RMSE&quot;</span><span class="p">:</span> <span class="n">rmse</span><span class="p">,</span> <span class="s2">&quot;R2&quot;</span><span class="p">:</span> <span class="n">r2</span><span class="p">,</span> <span class="s2">&quot;Spearman&quot;</span><span class="p">:</span> <span class="n">rho</span><span class="p">},</span>
-    <span class="p">{</span><span class="s2">&quot;partición&quot;</span><span class="p">:</span> <span class="s2">&quot;aleatoria (optimista)&quot;</span><span class="p">,</span>
-     <span class="s2">&quot;RMSE&quot;</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">mean_squared_error</span><span class="p">(</span><span class="n">ya_te</span><span class="p">,</span> <span class="n">pred_rand</span><span class="p">)),</span>
-     <span class="s2">&quot;R2&quot;</span><span class="p">:</span> <span class="n">r2_score</span><span class="p">(</span><span class="n">ya_te</span><span class="p">,</span> <span class="n">pred_rand</span><span class="p">),</span>
-     <span class="s2">&quot;Spearman&quot;</span><span class="p">:</span> <span class="n">spearmanr</span><span class="p">(</span><span class="n">ya_te</span><span class="p">,</span> <span class="n">pred_rand</span><span class="p">)</span><span class="o">.</span><span class="n">statistic</span><span class="p">},</span>
-<span class="p">])</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># La comparacion se hace con la validacion cruzada sobre DESARROLLO</span>
+<span class="c1"># (scripts/modelar.py): mismos modelos, mismos datos, solo cambia como se</span>
+<span class="c1"># reparten los folds. Reentrenar aqui con un split aleatorio que incluya el</span>
+<span class="c1"># test externo lo contaminaria.</span>
+<span class="n">cv</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">datos</span> <span class="o">/</span> <span class="s2">"resultados_cv.csv"</span><span class="p">)</span>
+<span class="n">comp</span> <span class="o">=</span> <span class="p">(</span><span class="n">cv</span><span class="p">[</span><span class="n">cv</span><span class="p">[</span><span class="s2">"modelo"</span><span class="p">]</span> <span class="o">!=</span> <span class="s2">"0_baseline_media"</span><span class="p">]</span>
+        <span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"modelo"</span><span class="p">,</span> <span class="s2">"esquema"</span><span class="p">])</span>
+        <span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">RMSE</span><span class="o">=</span><span class="p">(</span><span class="s2">"RMSE"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">),</span> <span class="n">R2</span><span class="o">=</span><span class="p">(</span><span class="s2">"R2"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">),</span> <span class="n">Spearman</span><span class="o">=</span><span class="p">(</span><span class="s2">"Spearman"</span><span class="p">,</span> <span class="s2">"mean"</span><span class="p">))</span>
+        <span class="o">.</span><span class="n">unstack</span><span class="p">(</span><span class="s2">"esquema"</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">comp</span><span class="p">[(</span><span class="s2">"R2"</span><span class="p">,</span> <span class="s2">"diferencia"</span><span class="p">)]</span> <span class="o">=</span> <span class="p">(</span><span class="n">comp</span><span class="p">[(</span><span class="s2">"R2"</span><span class="p">,</span> <span class="s2">"aleatorio"</span><span class="p">)]</span> <span class="o">-</span> <span class="n">comp</span><span class="p">[(</span><span class="s2">"R2"</span><span class="p">,</span> <span class="s2">"scaffold"</span><span class="p">)])</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
 <span class="n">comp</span>
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead tr th {
+        text-align: left;
+    }
+
+    .dataframe thead tr:last-of-type th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr>
+      <th></th>
+      <th colspan="2" halign="left">RMSE</th>
+      <th colspan="2" halign="left">R2</th>
+      <th colspan="2" halign="left">Spearman</th>
+      <th>R2</th>
+    </tr>
+    <tr>
+      <th>esquema</th>
+      <th>aleatorio</th>
+      <th>scaffold</th>
+      <th>aleatorio</th>
+      <th>scaffold</th>
+      <th>aleatorio</th>
+      <th>scaffold</th>
+      <th>diferencia</th>
+    </tr>
+    <tr>
+      <th>modelo</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>1_ridge</th>
+      <td>0.839</td>
+      <td>0.982</td>
+      <td>0.601</td>
+      <td>0.450</td>
+      <td>0.789</td>
+      <td>0.690</td>
+      <td>0.151</td>
+    </tr>
+    <tr>
+      <th>2_random_forest</th>
+      <td>0.755</td>
+      <td>0.895</td>
+      <td>0.677</td>
+      <td>0.542</td>
+      <td>0.836</td>
+      <td>0.756</td>
+      <td>0.135</td>
+    </tr>
+    <tr>
+      <th>3_hist_gradient_boosting</th>
+      <td>0.738</td>
+      <td>0.892</td>
+      <td>0.691</td>
+      <td>0.545</td>
+      <td>0.834</td>
+      <td>0.741</td>
+      <td>0.146</td>
+    </tr>
+    <tr>
+      <th>4_xgboost</th>
+      <td>0.711</td>
+      <td>0.854</td>
+      <td>0.713</td>
+      <td>0.582</td>
+      <td>0.848</td>
+      <td>0.768</td>
+      <td>0.131</td>
+    </tr>
+    <tr>
+      <th>5_lightgbm</th>
+      <td>0.719</td>
+      <td>0.863</td>
+      <td>0.706</td>
+      <td>0.573</td>
+      <td>0.843</td>
+      <td>0.760</td>
+      <td>0.133</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="important admonition">
+<p class="admonition-title">Cuánto engaña la partición aleatoria</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Modelo</p></th>
+<th class="head"><p>RMSE scaffold</p></th>
+<th class="head"><p>RMSE aleatorio</p></th>
+<th class="head"><p>Diferencia en <span class="math notranslate nohighlight">\(R^2\)</span></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Ridge</p></td>
+<td><p>0.982</p></td>
+<td><p>0.839</p></td>
+<td><p>+0.151</p></td>
+</tr>
+<tr class="row-odd"><td><p>Random Forest</p></td>
+<td><p>0.895</p></td>
+<td><p>0.755</p></td>
+<td><p>+0.134</p></td>
+</tr>
+<tr class="row-even"><td><p>HistGradientBoosting</p></td>
+<td><p>0.892</p></td>
+<td><p>0.738</p></td>
+<td><p>+0.146</p></td>
+</tr>
+<tr class="row-odd"><td><p>XGBoost</p></td>
+<td><p>0.854</p></td>
+<td><p>0.711</p></td>
+<td><p>+0.131</p></td>
+</tr>
+<tr class="row-even"><td><p>LightGBM</p></td>
+<td><p>0.863</p></td>
+<td><p>0.719</p></td>
+<td><p>+0.133</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>La partición aleatoria infla el <span class="math notranslate nohighlight">\(R^2\)</span> en 0.14 de media.</strong> Un trabajo que
+reportara <span class="math notranslate nohighlight">\(R^2 = 0.71\)</span> con partición aleatoria estaría describiendo un modelo cuyo
+rendimiento real sobre esqueletos nuevos es 0.58.</p>
+<p>La brecha aparece en los <strong>cinco</strong> modelos con señal y con magnitud parecida, así
+que no es un artefacto de ninguno. En el baseline, que no aprende nada, desaparece
+(+0.004): justo la comprobación de que mide memorización de análogos y no otra
+cosa. Es, además, es una propiedad de los datos, consecuencia directa de las
+series congenéricas que se detectaron en el capítulo 4.</p>
+<p>Esta tabla es, probablemente, el resultado más transferible del proyecto. La
+mayoría de los trabajos QSAR reportan solo una de las dos cifras.</p>
+</div>
+</section>
+<section id="validacion-externa-con-inhibidores-aprobados-por-la-fda">
+<h2>Validación externa con inhibidores aprobados por la FDA<a class="headerlink" href="#validacion-externa-con-inhibidores-aprobados-por-la-fda" title="Link to this heading">#</a></h2>
+<p>El test externo son moléculas de ChEMBL, curadas igual que las de entrenamiento.
+Una prueba más exigente es enfrentar el modelo a <strong>fármacos reales aprobados</strong>,
+tomados de una fuente independiente: la recopilación de Roskoski de inhibidores de
+quinasa de molécula pequeña aprobados por la FDA (<code class="docutils literal notranslate"><span class="pre">quinasas/</span></code>, 101 fármacos).</p>
+<div class="admonition warning">
+<p class="admonition-title">Advertencia</p>
+<p><strong>El filtro ingenuo falla aquí: <code class="docutils literal notranslate"><span class="pre">VEGFR</span></code> contiene <code class="docutils literal notranslate"><span class="pre">EGFR</span></code> como subcadena.</strong> Buscar
+<code class="docutils literal notranslate"><span class="pre">&quot;EGFR&quot;</span></code> en la columna de dianas cuela diez inhibidores de VEGFR —axitinib,
+pazopanib, sorafenib, sunitinib, vandetanib y compañía— que son de otra quinasa y
+arruinarían la comparación. El script usa <code class="docutils literal notranslate"><span class="pre">(?&lt;!V)EGFR</span></code> para excluirlos.</p>
+</div>
+<p>Dos avisos metodológicos antes de mirar el resultado:</p>
+<ol class="arabic simple">
+<li><p><strong>La tabla trae pKi, no pIC50.</strong> Son escalas parientes pero no intercambiables
+(capítulo 2), así que la métrica válida es la <strong>correlación de rangos de
+Spearman</strong>: ¿ordena bien el modelo los fármacos de menos a más potente? Un RMSE
+entre pIC50 predicho y pKi tabulado no sería interpretable.</p></li>
+<li><p><strong>Hay que comprobar que no estaban en el entrenamiento.</strong> El script marca cada
+fármaco; los siete que se analizan son <code class="docutils literal notranslate"><span class="pre">nunca</span> <span class="pre">vista</span></code>.</p></li>
+</ol>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="n">fda</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"../datos/procesados/validacion_fda.csv"</span><span class="p">)</span>
+<span class="n">stats</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="nb">open</span><span class="p">(</span><span class="s2">"../datos/procesados/validacion_fda.json"</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">))</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"n = </span><span class="si">{</span><span class="n">stats</span><span class="p">[</span><span class="s1">'n'</span><span class="p">]</span><span class="si">}</span><span class="s2">   Spearman rho = </span><span class="si">{</span><span class="n">stats</span><span class="p">[</span><span class="s1">'spearman'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">   "</span>
+      <span class="sa">f</span><span class="s2">"p = </span><span class="si">{</span><span class="n">stats</span><span class="p">[</span><span class="s1">'pvalue'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"rango de pKi tabulado : </span><span class="si">{</span><span class="n">fda</span><span class="o">.</span><span class="n">pKi</span><span class="o">.</span><span class="n">min</span><span class="p">()</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> - </span><span class="si">{</span><span class="n">fda</span><span class="o">.</span><span class="n">pKi</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"rango predicho        : </span><span class="si">{</span><span class="n">fda</span><span class="o">.</span><span class="n">pic50_pred</span><span class="o">.</span><span class="n">min</span><span class="p">()</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> - </span><span class="si">{</span><span class="n">fda</span><span class="o">.</span><span class="n">pic50_pred</span><span class="o">.</span><span class="n">max</span><span class="p">()</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"sesgo medio           : </span><span class="si">{</span><span class="p">(</span><span class="n">fda</span><span class="o">.</span><span class="n">pic50_pred</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">fda</span><span class="o">.</span><span class="n">pKi</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="si">:</span><span class="s2">+.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="n">fda</span><span class="p">[[</span><span class="s2">"Drug"</span><span class="p">,</span> <span class="s2">"pKi"</span><span class="p">,</span> <span class="s2">"pic50_pred"</span><span class="p">,</span> <span class="s2">"estado"</span><span class="p">]]</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"pKi"</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>n = 7   Spearman rho = 0.357   p = 0.432
+rango de pKi tabulado : 7.99 - 9.50
+rango predicho        : 7.57 - 8.53
+sesgo medio           : -0.91
+</pre></div>
+</div>
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Drug</th>
+      <th>pKi</th>
+      <th>pic50_pred</th>
+      <th>estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>Erlotinib</td>
+      <td>9.50</td>
+      <td>7.944623</td>
+      <td>nunca vista</td>
+    </tr>
+    <tr>
+      <th>1</th>
+      <td>Afatinib</td>
+      <td>9.33</td>
+      <td>8.533398</td>
+      <td>nunca vista</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>Gefitinib</td>
+      <td>9.30</td>
+      <td>7.568188</td>
+      <td>nunca vista</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>Lapatinib</td>
+      <td>9.00</td>
+      <td>7.770620</td>
+      <td>nunca vista</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>Dacomitinib</td>
+      <td>8.70</td>
+      <td>8.278058</td>
+      <td>nunca vista</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>Osimertinib</td>
+      <td>8.15</td>
+      <td>7.800822</td>
+      <td>nunca vista</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>Lazertinib</td>
+      <td>7.99</td>
+      <td>7.727045</td>
+      <td>nunca vista</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
+</div>
+<div class="warning admonition">
+<p class="admonition-title">El resultado es negativo, y es informativo</p>
+<div class="pst-scrollable-table-container"><table class="table">
+<thead>
+<tr class="row-odd"><th class="head"><p>Fármaco</p></th>
+<th class="head"><p>pKi tabulado</p></th>
+<th class="head"><p>pIC50 predicho</p></th>
+<th class="head"><p>rango real</p></th>
+<th class="head"><p>rango predicho</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Erlotinib</p></td>
+<td><p>9.50</p></td>
+<td><p>7.94</p></td>
+<td><p>1</p></td>
+<td><p>3</p></td>
+</tr>
+<tr class="row-odd"><td><p>Afatinib</p></td>
+<td><p>9.33</p></td>
+<td><p>8.53</p></td>
+<td><p>2</p></td>
+<td><p>1</p></td>
+</tr>
+<tr class="row-even"><td><p>Gefitinib</p></td>
+<td><p>9.30</p></td>
+<td><p>7.57</p></td>
+<td><p>3</p></td>
+<td><p>7</p></td>
+</tr>
+<tr class="row-odd"><td><p>Lapatinib</p></td>
+<td><p>9.00</p></td>
+<td><p>7.77</p></td>
+<td><p>4</p></td>
+<td><p>5</p></td>
+</tr>
+<tr class="row-even"><td><p>Dacomitinib</p></td>
+<td><p>8.70</p></td>
+<td><p>8.28</p></td>
+<td><p>5</p></td>
+<td><p>2</p></td>
+</tr>
+<tr class="row-odd"><td><p>Osimertinib</p></td>
+<td><p>8.15</p></td>
+<td><p>7.80</p></td>
+<td><p>6</p></td>
+<td><p>4</p></td>
+</tr>
+<tr class="row-even"><td><p>Lazertinib</p></td>
+<td><p>7.99</p></td>
+<td><p>7.73</p></td>
+<td><p>7</p></td>
+<td><p>6</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Spearman ρ = 0.357, p = 0.43, n = 7.</strong> No es distinguible de cero. Con siete
+moléculas, cualquier ordenación medio razonable daría algo parecido: el modelo
+<strong>no demuestra</strong> ordenar bien los fármacos aprobados.</p>
+<p>Hay dos lecturas y conviene no confundirlas:</p>
+<ul class="simple">
+<li><p><strong>La estadística:</strong> n = 7 no da potencia para detectar nada. Esto no es evidencia
+de que el modelo falle; es ausencia de evidencia en cualquier dirección.</p></li>
+<li><p><strong>La sustantiva, que sí dice algo:</strong> mírense las columnas de valores, no los
+rangos. Los pKi reales se reparten entre 7.99 y 9.50 —una década y media de
+concentración— mientras las predicciones se apiñan entre <strong>7.57 y 8.53</strong>. El
+modelo comprime el rango a la mitad y <strong>subestima a los siete sin excepción</strong>.</p></li>
+</ul>
+<p>Eso segundo no es ruido: es exactamente la regresión a la media medida unas
+secciones más arriba, reapareciendo en el peor sitio posible. Estos siete fármacos
+son los compuestos más potentes que existen contra esta diana, es decir, justo el
+extremo donde el modelo documentadamente se achata.</p>
+</div>
+<div class="important admonition">
+<p class="admonition-title">Por qué este resultado se queda en el libro</p>
+<p>Es tentador omitir una validación que sale plana. Pero una validación externa
+negativa con n = 7 es información real sobre el alcance del modelo, y el trabajo
+pierde credibilidad —no la gana— si solo se publican las comprobaciones que
+salieron bien.</p>
+<p>Lo que haría falta para concluir algo: un panel publicado con decenas o cientos de
+compuestos medidos en condiciones homogéneas, como PKIS2. Faltan además los SMILES
+de mobcertinib y sunvozertinib, que ChEMBL no devuelve por nombre; añadirlos a mano
+en <code class="docutils literal notranslate"><span class="pre">quinasas/smiles_fda.csv</span></code> subiría la muestra a nueve, que sigue siendo poco.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Nota</p>
+<p><strong>Un detalle de procedencia que conviene anotar.</strong> Los SMILES de estos fármacos se
+pidieron a <code class="docutils literal notranslate"><span class="pre">www.ebi.ac.uk</span></code>, que ese día servía <strong>ChEMBL_37</strong>, mientras que el
+conjunto de entrenamiento se descargó del espejo <code class="docutils literal notranslate"><span class="pre">wwwdev.ebi.ac.uk</span></code>, que servía
+<strong>ChEMBL_38</strong>. Para estructuras de fármacos aprobados la diferencia es irrelevante
+—no cambian entre versiones—, pero ilustra por qué el servidor usado se anota en
+los ficheros de procedencia: dos espejos del mismo servicio pueden no estar
+sirviendo la misma versión de la base de datos.</p>
 </div>
 </section>
 <section id="peores-predicciones">
 <h2>Peores predicciones<a class="headerlink" href="#peores-predicciones" title="Link to this heading">#</a></h2>
 <p>Mirar los diez mayores errores a menudo revela problemas de datos (un valor mal
-transcrito, un compuesto con mecanismo distinto) más que fallos del modelo.</p>
+transcrito en ChEMBL) más que fallos del modelo.</p>
+<div class="tip admonition">
+<p class="admonition-title">Lo observado</p>
+<p>Los diez peores errores van de 2.5 a 3.4 unidades log. Se reparten en dos grupos:</p>
+<ul class="simple">
+<li><p><strong>Tres están fuera de dominio</strong> (Tanimoto &lt; 0.40 al entrenamiento): CHEMBL1880739,
+CHEMBL6132839 y CHEMBL268501. Para los tres el modelo predijo ~5.2–5.7 cuando el
+valor real ronda 8.6–8.7. Error esperado y correctamente señalado de antemano por
+la similitud: el modelo no tenía con qué compararlos.</p></li>
+<li><p><strong>Siete están dentro de dominio</strong> (Tanimoto 0.45–0.81) y merecen revisión manual.
+Varios son casos donde el modelo predice ~7.6–8.1 y el dato dice ~4.2–5.3: una
+discrepancia de dos o tres órdenes de magnitud entre moléculas que estructuralmente
+se parecen mucho a compuestos potentes.</p></li>
+</ul>
+<p>Ese segundo grupo es el interesante. Puede tratarse de <em>activity cliffs</em> reales
+—cambios mínimos de estructura con efecto enorme, que son precisamente lo que un
+modelo basado en similitud no puede capturar— o de errores de transcripción en la
+fuente. Distinguir entre ambas cosas requiere ir al artículo original.</p>
+</div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">peores</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
-    <span class="s2">&quot;chembl_id&quot;</span><span class="p">:</span> <span class="n">meta</span><span class="p">[</span><span class="s2">&quot;chembl_id&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">idx_te</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">,</span>
-    <span class="s2">&quot;smiles&quot;</span><span class="p">:</span> <span class="n">meta</span><span class="p">[</span><span class="s2">&quot;smiles&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">idx_te</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">,</span>
-    <span class="s2">&quot;obs&quot;</span><span class="p">:</span> <span class="n">y_te</span><span class="p">,</span> <span class="s2">&quot;pred&quot;</span><span class="p">:</span> <span class="n">y_pred</span><span class="p">,</span> <span class="s2">&quot;error&quot;</span><span class="p">:</span> <span class="n">residuos</span><span class="p">,</span>
-    <span class="s2">&quot;sim_max&quot;</span><span class="p">:</span> <span class="n">sim_max</span><span class="p">,</span>
-<span class="p">})</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">abs_err</span><span class="o">=</span><span class="k">lambda</span> <span class="n">d</span><span class="p">:</span> <span class="n">d</span><span class="p">[</span><span class="s2">&quot;error&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">abs</span><span class="p">())</span><span class="o">.</span><span class="n">nlargest</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="s2">&quot;abs_err&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">peores</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+    <span class="s2">"molecule_chembl_id"</span><span class="p">:</span> <span class="n">meta</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">es_test</span><span class="p">,</span> <span class="s2">"molecule_chembl_id"</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">,</span>
+    <span class="s2">"smiles"</span><span class="p">:</span> <span class="n">meta</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">es_test</span><span class="p">,</span> <span class="s2">"smiles"</span><span class="p">]</span><span class="o">.</span><span class="n">values</span><span class="p">,</span>
+    <span class="s2">"obs"</span><span class="p">:</span> <span class="n">y_te</span><span class="p">,</span> <span class="s2">"pred"</span><span class="p">:</span> <span class="n">y_pred</span><span class="p">,</span> <span class="s2">"error"</span><span class="p">:</span> <span class="n">residuos</span><span class="p">,</span>
+    <span class="s2">"sim_max"</span><span class="p">:</span> <span class="n">sim_max</span><span class="p">,</span>
+<span class="p">})</span><span class="o">.</span><span class="n">assign</span><span class="p">(</span><span class="n">abs_err</span><span class="o">=</span><span class="k">lambda</span> <span class="n">d</span><span class="p">:</span> <span class="n">d</span><span class="p">[</span><span class="s2">"error"</span><span class="p">]</span><span class="o">.</span><span class="n">abs</span><span class="p">())</span><span class="o">.</span><span class="n">nlargest</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="s2">"abs_err"</span><span class="p">)</span>
 
-<span class="n">peores</span><span class="p">[[</span><span class="s2">&quot;chembl_id&quot;</span><span class="p">,</span> <span class="s2">&quot;obs&quot;</span><span class="p">,</span> <span class="s2">&quot;pred&quot;</span><span class="p">,</span> <span class="s2">&quot;error&quot;</span><span class="p">,</span> <span class="s2">&quot;sim_max&quot;</span><span class="p">]]</span>
+<span class="n">peores</span><span class="p">[[</span><span class="s2">"molecule_chembl_id"</span><span class="p">,</span> <span class="s2">"obs"</span><span class="p">,</span> <span class="s2">"pred"</span><span class="p">,</span> <span class="s2">"error"</span><span class="p">,</span> <span class="s2">"sim_max"</span><span class="p">]]</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
+<div class="cell_output docutils container">
+<div class="output text_html"><div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>molecule_chembl_id</th>
+      <th>obs</th>
+      <th>pred</th>
+      <th>error</th>
+      <th>sim_max</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>426</th>
+      <td>CHEMBL5173517</td>
+      <td>10.000</td>
+      <td>6.920</td>
+      <td>3.080</td>
+      <td>0.287</td>
+    </tr>
+    <tr>
+      <th>427</th>
+      <td>CHEMBL6145857</td>
+      <td>10.000</td>
+      <td>6.938</td>
+      <td>3.062</td>
+      <td>0.287</td>
+    </tr>
+    <tr>
+      <th>417</th>
+      <td>CHEMBL415738</td>
+      <td>9.000</td>
+      <td>6.248</td>
+      <td>2.752</td>
+      <td>0.473</td>
+    </tr>
+    <tr>
+      <th>777</th>
+      <td>CHEMBL5090133</td>
+      <td>5.124</td>
+      <td>7.828</td>
+      <td>-2.704</td>
+      <td>0.687</td>
+    </tr>
+    <tr>
+      <th>1131</th>
+      <td>CHEMBL6120309</td>
+      <td>10.046</td>
+      <td>7.362</td>
+      <td>2.684</td>
+      <td>0.808</td>
+    </tr>
+    <tr>
+      <th>398</th>
+      <td>CHEMBL590878</td>
+      <td>8.203</td>
+      <td>5.528</td>
+      <td>2.675</td>
+      <td>0.220</td>
+    </tr>
+    <tr>
+      <th>488</th>
+      <td>CHEMBL5206444</td>
+      <td>9.699</td>
+      <td>7.245</td>
+      <td>2.454</td>
+      <td>0.277</td>
+    </tr>
+    <tr>
+      <th>344</th>
+      <td>CHEMBL5208349</td>
+      <td>5.097</td>
+      <td>7.492</td>
+      <td>-2.395</td>
+      <td>0.659</td>
+    </tr>
+    <tr>
+      <th>248</th>
+      <td>CHEMBL5785289</td>
+      <td>5.016</td>
+      <td>7.396</td>
+      <td>-2.380</td>
+      <td>0.698</td>
+    </tr>
+    <tr>
+      <th>537</th>
+      <td>CHEMBL152905</td>
+      <td>9.569</td>
+      <td>7.235</td>
+      <td>2.333</td>
+      <td>0.635</td>
+    </tr>
+  </tbody>
+</table>
+</div></div></div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">rdkit.Chem</span><span class="w"> </span><span class="kn">import</span> <span class="n">Draw</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">rdkit</span><span class="w"> </span><span class="kn">import</span> <span class="n">Chem</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">rdkit.Chem</span><span class="w"> </span><span class="kn">import</span> <span class="n">Draw</span>
 
-<span class="n">ms</span> <span class="o">=</span> <span class="p">[</span><span class="n">Chem</span><span class="o">.</span><span class="n">MolFromSmiles</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">peores</span><span class="p">[</span><span class="s2">&quot;smiles&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">)]</span>
-<span class="n">leyendas</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s2">&quot;obs </span><span class="si">{</span><span class="n">o</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> / pred </span><span class="si">{</span><span class="n">p</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">&quot;</span>
-            <span class="k">for</span> <span class="n">o</span><span class="p">,</span> <span class="n">p</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">peores</span><span class="p">[</span><span class="s2">&quot;obs&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">),</span> <span class="n">peores</span><span class="p">[</span><span class="s2">&quot;pred&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">))]</span>
+<span class="n">ms</span> <span class="o">=</span> <span class="p">[</span><span class="n">Chem</span><span class="o">.</span><span class="n">MolFromSmiles</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">peores</span><span class="p">[</span><span class="s2">"smiles"</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">)]</span>
+<span class="n">leyendas</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"obs </span><span class="si">{</span><span class="n">o</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> / pred </span><span class="si">{</span><span class="n">p</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">"</span>
+            <span class="k">for</span> <span class="n">o</span><span class="p">,</span> <span class="n">p</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">peores</span><span class="p">[</span><span class="s2">"obs"</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">),</span> <span class="n">peores</span><span class="p">[</span><span class="s2">"pred"</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">6</span><span class="p">))]</span>
 <span class="n">Draw</span><span class="o">.</span><span class="n">MolsToGridImage</span><span class="p">(</span><span class="n">ms</span><span class="p">,</span> <span class="n">molsPerRow</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">subImgSize</span><span class="o">=</span><span class="p">(</span><span class="mi">280</span><span class="p">,</span> <span class="mi">220</span><span class="p">),</span> <span class="n">legends</span><span class="o">=</span><span class="n">leyendas</span><span class="p">)</span>
 </pre></div>
 </div>
+</div>
+<div class="cell_output docutils container">
+<img alt="../_images/25040a17a2eae2a4429713904e8182fc2e29c9e59db308973fb6fc92a80f8702.png" src="../_images/25040a17a2eae2a4429713904e8182fc2e29c9e59db308973fb6fc92a80f8702.png" />
 </div>
 </div>
 </section>
@@ -686,16 +1452,16 @@ transcrito, un compuesto con mecanismo distinto) más que fallos del modelo.</p>
         },
         codeMirrorConfig: {
             theme: "abcdef",
-            mode: "python"
+            mode: "kinases"
         },
         kernelOptions: {
-            name: "python3",
+            name: "kinases",
             path: "./capitulos"
         },
         predefinedOutput: true
     }
     </script>
-    <script>kernelName = 'python3'</script>
+    <script>kernelName = 'kinases'</script>
 
                 </article>
               
@@ -742,11 +1508,12 @@ transcrito, un compuesto con mecanismo distinto) más que fallos del modelo.</p>
     <i class="fa-solid fa-list"></i> Contenido
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="pst-show_toc_level nav section-nav flex-column">
+    <ul class="visible nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#metricas-globales">Métricas globales</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#predicho-frente-a-observado">Predicho frente a observado</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dominio-de-aplicabilidad">Dominio de aplicabilidad</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#comparacion-con-particion-aleatoria">Comparación con partición aleatoria</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#validacion-externa-con-inhibidores-aprobados-por-la-fda">Validación externa con inhibidores aprobados por la FDA</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#peores-predicciones">Peores predicciones</a></li>
 </ul>
   </nav></div>
@@ -796,8 +1563,8 @@ Por Laura
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
 
   <footer class="bd-footer">
   </footer>

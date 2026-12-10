@@ -1,0 +1,652 @@
+
+<!DOCTYPE html>
+
+
+<html lang="es" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Glosario &#8212; Investigación de inhibidores de quinasas</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-thebe.css?v=4fa983c6" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+  
+  <!-- So that users can add custom icons -->
+  <script src="../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+
+    <script src="../_static/documentation_options.js?v=78d55cf8"></script>
+    <script src="../_static/doctools.js?v=9a2dae69"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../_static/translations.js?v=d190bf04"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="../_static/sphinx-thebe.js?v=c100c467"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'capitulos/10_glosario';</script>
+    <link rel="index" title="Índice" href="../genindex.html" />
+    <link rel="search" title="Búsqueda" href="../search.html" />
+    <link rel="next" title="Bibliografía" href="../referencias.html" />
+    <link rel="prev" title="Conclusiones" href="09_conclusiones.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="es"/>
+  <meta name="docsearch:version" content="" />
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Saltar al contenido principal</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Volver arriba</button>
+
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Advertencia de versión"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../intro.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Investigación de inhibidores de quinasas</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Búsqueda</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="../intro.html">
+                    Investigación de inhibidores de quinasas
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Contexto</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="01_introduccion_quinasas.html">Introducción a las quinasas</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_planteamiento.html">Planteamiento del problema</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Datos</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="03_datos.html">Datos</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_eda.html">Análisis exploratorio</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Modelado</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="05_representacion_moleculas.html">Representación molecular</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_modelado_ml.html">Modelado</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_evaluacion.html">Evaluación</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_interpretabilidad.html">Interpretabilidad</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Cierre</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="09_conclusiones.html">Conclusiones</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Material de apoyo</span></p>
+<ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Glosario</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../referencias.html">Bibliografía</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../LICENCIA.html">Licencias y procedencia del material</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/lauraformore/kinases_Investigation" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Repositorio de origen"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/lauraformore/kinases_Investigation/issues/new?title=Issue%20on%20page%20%2Fcapitulos/10_glosario.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Abrir un problema"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Descarga esta pagina">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="../_sources/capitulos/10_glosario.md" target="_blank"
+   class="btn btn-sm btn-download-source-button dropdown-item"
+   title="Descargar archivo fuente"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()"
+  class="btn btn-sm btn-download-pdf-button dropdown-item"
+  title="Imprimir en PDF"
+  data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
+  title="Modo de pantalla completa"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Tema" data-bs-title="Tema"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Claro"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Oscuro"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="Sistema"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Búsqueda" aria-label="Búsqueda" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Glosario</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenido </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quimica-y-farmacologia">Química y farmacología</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#representacion-molecular">Representación molecular</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aprendizaje-automatico">Aprendizaje automático</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="glosario">
+<h1>Glosario<a class="headerlink" href="#glosario" title="Link to this heading">#</a></h1>
+<p>Este proyecto cruza dos vocabularios que rara vez se encuentran: el de la química
+medicinal y el del aprendizaje automático. Varios términos significan cosas
+distintas en cada uno —«validación» y «actividad» son los peores—, así que aquí
+van definidos como se usan en este libro.</p>
+<section id="quimica-y-farmacologia">
+<h2>Química y farmacología<a class="headerlink" href="#quimica-y-farmacologia" title="Link to this heading">#</a></h2>
+<p><strong>Quinasa (proteína quinasa).</strong> Enzima que transfiere un grupo fosfato desde el
+ATP a otra proteína. El genoma humano codifica 518, y muchas controlan señales de
+proliferación celular; por eso son dianas oncológicas de primera línea.</p>
+<p><strong>EGFR.</strong> <em>Epidermal Growth Factor Receptor</em>. La quinasa estudiada aquí; su
+identificador en ChEMBL es <code class="docutils literal notranslate"><span class="pre">CHEMBL203</span></code>. No confundir con <strong>VEGFR</strong>, otra quinasa
+cuyo nombre contiene «EGFR» como subcadena y que arruina los filtros ingenuos de
+texto (ver capítulo 7).</p>
+<p><strong>Sitio de ATP.</strong> La cavidad de la quinasa donde encaja el ATP. La mayoría de los
+inhibidores aprobados compiten por este hueco, de ahí que compartan rasgos
+estructurales.</p>
+<p><strong>Región bisagra (<em>hinge</em>).</strong> El tramo de la quinasa que forma puentes de
+hidrógeno con el adenina del ATP. Un inhibidor competitivo suele imitar esos
+puentes; el patrón <code class="docutils literal notranslate"><span class="pre">ncn</span></code> de las quinazolinas que aparece en el capítulo 8 es
+exactamente eso.</p>
+<p><strong>IC50.</strong> Concentración de compuesto que reduce a la mitad la actividad de la
+enzima en un ensayo. Se mide en nM o µM. <strong>Depende de las condiciones del
+ensayo</strong>, muy en particular de la concentración de ATP, porque el inhibidor y el
+ATP compiten.</p>
+<p><strong>pIC50.</strong> <span class="math notranslate nohighlight">\(-\log_{10}\)</span> del IC50 expresado en molar; equivalente a
+<span class="math notranslate nohighlight">\(9 - \log_{10}(\text{IC50 en nM})\)</span>. Es la variable objetivo de este trabajo. Un
+pIC50 de 9 es 1 nM (muy potente); uno de 5 es 10 µM (débil). Se trabaja en escala
+logarítmica porque las concentraciones abarcan muchos órdenes de magnitud y
+porque la energía de unión es logarítmica en la concentración.</p>
+<p><strong>Ki / pKi.</strong> Constante de inhibición y su logaritmo negativo. Mide afinidad e
+intenta ser independiente de las condiciones del ensayo. <strong>No es intercambiable
+con el pIC50</strong>: correlacionan, pero el desplazamiento entre ambos varía de ensayo
+en ensayo. Por eso la validación externa del capítulo 7 compara <em>rangos</em> y no
+valores absolutos.</p>
+<p><strong>Ensayo bioquímico vs. celular.</strong> El bioquímico mide sobre proteína purificada;
+el celular, sobre células vivas. En el celular la molécula tiene que atravesar la
+membrana, puede ser expulsada por bombas de eflujo y compite con mucho más ATP,
+así que el valor sale sistemáticamente peor. En este proyecto solo se modela el
+bioquímico (<code class="docutils literal notranslate"><span class="pre">assay_type</span> <span class="pre">=</span> <span class="pre">B</span></code>); los celulares quedan apartados.</p>
+<p><strong>Valor censurado.</strong> Una medida del tipo <code class="docutils literal notranslate"><span class="pre">IC50</span> <span class="pre">&gt;</span> <span class="pre">10000</span> <span class="pre">nM</span></code>. No es un número sino
+una frontera: a la máxima concentración ensayada el compuesto no llegó a inhibir
+la mitad. Tratarlo como si fuera 10 000 inventaría un dato.</p>
+<p><strong>SMILES.</strong> Cadena de texto que codifica la estructura 2D de una molécula.
+<code class="docutils literal notranslate"><span class="pre">CC(=O)Oc1ccccc1C(=O)O</span></code> es la aspirina.</p>
+<p><strong>InChIKey.</strong> Identificador de longitud fija derivado de la estructura. Sirve para
+detectar que dos SMILES distintos son la misma molécula.</p>
+<p><strong>Estandarización.</strong> Poner todas las estructuras en la misma convención antes de
+compararlas: quitar contraiones (desalar), neutralizar cargas, fijar tautómeros.
+Sin esto, la misma molécula aparece varias veces y contamina la partición.</p>
+<p><strong>Scaffold de Bemis–Murcko.</strong> El esqueleto de una molécula: se le quitan las
+cadenas laterales y queda el sistema de anillos con sus conectores. Dos análogos
+cercanos comparten scaffold. Es la unidad de agrupación de la partición.</p>
+<p><strong>Farmacóforo.</strong> El conjunto de rasgos estructurales responsables de la actividad.
+En EGFR, el núcleo 4-anilinoquinazolina de gefitinib y erlotinib.</p>
+</section>
+<section id="representacion-molecular">
+<h2>Representación molecular<a class="headerlink" href="#representacion-molecular" title="Link to this heading">#</a></h2>
+<p><strong>Descriptor.</strong> Un número calculado de la estructura: peso molecular, logP,
+superficie polar, número de donantes de puente de hidrógeno. Aquí se usan 160.</p>
+<p><strong>Fingerprint (huella molecular).</strong> Vector de bits donde cada posición indica la
+presencia de un entorno químico. Convierte una molécula en algo que un modelo
+puede digerir.</p>
+<p><strong>ECFP4 / Morgan radio 2.</strong> El fingerprint usado aquí. Para cada átomo recoge su
+entorno hasta dos enlaces de distancia, lo codifica y lo proyecta sobre 2 048
+posiciones.</p>
+<p><strong>Colisión de hash.</strong> Como hay más entornos químicos posibles que posiciones,
+entornos distintos acaban en el mismo bit. Por eso un bit no se puede leer como
+«este fragmento concreto vale +0.13» (capítulo 8).</p>
+<p><strong>Tanimoto.</strong> Medida de similitud entre dos fingerprints: bits en común divididos
+entre bits totales. Va de 0 a 1. Aquí se usa para medir cuán lejos está una
+molécula nueva del conjunto de entrenamiento.</p>
+</section>
+<section id="aprendizaje-automatico">
+<h2>Aprendizaje automático<a class="headerlink" href="#aprendizaje-automatico" title="Link to this heading">#</a></h2>
+<p><strong>QSAR.</strong> <em>Quantitative Structure–Activity Relationship</em>. La familia de métodos
+que relaciona estructura química con actividad medida. Este proyecto es un QSAR.</p>
+<p><strong>Regresión.</strong> Predecir un número continuo (aquí, el pIC50), frente a
+clasificación, que predice una categoría.</p>
+<p><strong>Scaffold split.</strong> Partir los datos de modo que todas las moléculas con el mismo
+esqueleto caigan del mismo lado. Impide que el modelo se evalúe sobre análogos casi
+idénticos a los que vio entrenando. <strong>Es la decisión metodológica más importante
+del proyecto</strong>: con partición aleatoria el <span class="math notranslate nohighlight">\(R^2\)</span> sale 0.14 más alto sin que el
+modelo sea mejor.</p>
+<p><strong>Fuga de información (<em>leakage</em>).</strong> Que algo del conjunto de prueba influya en el
+entrenamiento. En QSAR la forma más común es la partición aleatoria con análogos
+repartidos entre train y test.</p>
+<p><strong>Test externo.</strong> Partición apartada al principio y abierta una sola vez, al
+final. Si se mira varias veces para decidir, deja de ser externo.</p>
+<p><strong>Validación cruzada (CV).</strong> Partir el desarrollo en <span class="math notranslate nohighlight">\(k\)</span> trozos y entrenar <span class="math notranslate nohighlight">\(k\)</span>
+veces, dejando uno fuera cada vez. Aquí <code class="docutils literal notranslate"><span class="pre">GroupKFold(5)</span></code> agrupando por scaffold.</p>
+<div class="warning admonition">
+<p class="admonition-title">«Validación» significa dos cosas distintas</p>
+<p>En machine learning, <em>validación</em> es la partición que se usa para ajustar
+decisiones (hiperparámetros, elección de modelo). En farmacología, <em>validación</em>
+es confirmar experimentalmente que algo funciona. Cuando el capítulo 7 habla de
+«validación externa con fármacos de la FDA» está más cerca del segundo sentido:
+comprobar que el modelo ordena bien moléculas reales.</p>
+</div>
+<p><strong>Out-of-fold (OOF).</strong> Predicción de una molécula hecha por el modelo del fold en
+que esa molécula quedaba fuera del entrenamiento. Permite probar ensambles sin
+volver a entrenar.</p>
+<p><strong>Hiperparámetro.</strong> Ajuste que no se aprende de los datos sino que se fija antes
+(profundidad del árbol, tasa de aprendizaje).</p>
+<p><strong>Gradient boosting / XGBoost / LightGBM.</strong> Modelos que suman árboles de decisión,
+cada uno corrigiendo el error del anterior. XGBoost ajustado es el modelo final.</p>
+<p><strong>RMSE.</strong> Raíz del error cuadrático medio, en unidades de pIC50. Un RMSE de 0.8
+significa equivocarse por un factor de ~6 en concentración.</p>
+<p><strong><span class="math notranslate nohighlight">\(R^2\)</span>.</strong> Fracción de la varianza explicada. 0 es tan bueno como predecir siempre
+la media; 1 es perfecto.</p>
+<p><strong>Spearman ρ.</strong> Correlación de <em>rangos</em>: mide si el modelo <strong>ordena</strong> bien, sin
+exigir que acierte el valor. Para priorizar qué sintetizar primero, es la métrica
+que importa.</p>
+<p><strong>Dominio de aplicabilidad.</strong> La región del espacio químico donde las predicciones
+del modelo son fiables. Aquí se cuantifica con la similitud de Tanimoto al vecino
+más cercano del entrenamiento.</p>
+<p><strong>Regresión a la media.</strong> La tendencia del modelo a aplanar los extremos:
+sobreestima lo muy débil y subestima lo muy potente. En este proyecto está medida
+por tramos en el capítulo 7.</p>
+<p><strong>SHAP.</strong> Método que reparte la predicción entre las variables de entrada,
+indicando cuánto empuja cada una hacia arriba o hacia abajo. Da atribución local
+(por molécula) que luego se agrega.</p>
+<p><strong>Importancia por permutación.</strong> Alternativa a SHAP: se baraja una variable y se
+mide cuánto empeora el modelo. Más lenta, pero no depende de la estructura interna
+del modelo.</p>
+</section>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "binder-examples/jupyter-stacks-datascience",
+            ref: "master",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./capitulos"
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="09_conclusiones.html"
+       title="página anterior">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">anterior</p>
+        <p class="prev-next-title">Conclusiones</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="../referencias.html"
+       title="siguiente página">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">siguiente</p>
+        <p class="prev-next-title">Bibliografía</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenido
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="visible nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#quimica-y-farmacologia">Química y farmacología</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#representacion-molecular">Representación molecular</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#aprendizaje-automatico">Aprendizaje automático</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Por Laura
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2026.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>

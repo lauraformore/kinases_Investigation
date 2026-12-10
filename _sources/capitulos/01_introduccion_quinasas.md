@@ -4,7 +4,7 @@
 
 Las **proteínas quinasas** son enzimas que transfieren un grupo fosfato desde el ATP a un residuo de otra proteína (serina, treonina o tirosina). Esa fosforilación actúa como un interruptor: cambia la conformación, la actividad o la localización de la proteína diana. Es el mecanismo básico de transmisión de señales dentro de la célula.
 
-El genoma humano codifica unas **518 quinasas**, el llamado *quinoma*. Se agrupan en familias según la similitud de su dominio catalítico:
+El genoma humano codifica unas **518 quinasas**, el llamado *quinoma* {cite}`manning2002kinome`. Se agrupan en familias según la similitud de su dominio catalítico:
 
 | Grupo | Ejemplos | Función predominante |
 |---|---|---|
@@ -36,7 +36,7 @@ Un inhibidor de quinasa es una molécula pequeña que se une a la enzima y le im
 - **Tipo III / IV** — alostéricos; se unen fuera del sitio del ATP. Ejemplo: trametinib (MEK).
 - **Covalentes** — forman un enlace irreversible con un residuo nucleofílico, típicamente una cisteína. Ejemplo: osimertinib (EGFR C797).
 
-Desde la aprobación de imatinib en 2001, la FDA ha autorizado más de 80 inhibidores de quinasas, mayoritariamente en oncología. Es la clase de fármaco dirigido más numerosa.
+Desde la aprobación de imatinib en 2001 la aprobación de inhibidores de quinasas no ha dejado de acelerarse {cite}`cohen2021kinase`: la recopilación de Roskoski que este proyecto usa como validación externa (`quinasas/`, actualizada a diciembre de 2025) lista **101 inhibidores de molécula pequeña aprobados**, la mayoría en oncología. Es la clase de fármaco dirigido más numerosa.
 
 ## El problema de la selectividad
 
@@ -65,6 +65,8 @@ Esta variable, **pK**, es la que el modelo del proyecto va a predecir.
 
 ## Lecturas de partida
 
-- Manning et al. (2002), *The protein kinase complement of the human genome*, Science.
-- Roskoski (2024), revisiones anuales de inhibidores de quinasas aprobados.
-- Cohen, Cross & Jänne (2021), *Kinase drug discovery 20 years after imatinib*, Nat Rev Drug Discov.
+El quinoma humano quedó definido por Manning y colaboradores {cite}`manning2002kinome`;
+la revisión de Cohen, Cross y Jänne {cite}`cohen2021kinase` recorre las dos décadas de
+descubrimiento de fármacos posteriores a imatinib. Las revisiones anuales de Roskoski
+mantienen al día el catálogo de aprobados, y son la fuente de la tabla que se usa en el
+capítulo 7. La bibliografía completa está [al final del libro](../referencias).

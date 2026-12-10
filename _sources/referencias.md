@@ -1,5 +1,19 @@
 # Bibliografía
 
+## Obras citadas en el texto
+
+Generada automáticamente desde `referencias.bib` a partir de las citas `{cite}`
+que aparecen en los capítulos.
+
+```{bibliography}
+:style: unsrt
+```
+
+## Lecturas de referencia
+
+La lista siguiente no está citada en el texto; recoge el material de fondo que
+sostiene las decisiones del proyecto.
+
 ## Quinasas y oncología
 
 - Manning, G. et al. (2002). *The protein kinase complement of the human genome*.
@@ -54,7 +68,7 @@
 ## Herramientas
 
 - **RDKit** — <https://www.rdkit.org/docs/> — cheminformática en Python.
-- **ChEMBL web resource client** — <https://github.com/chembl/chembl_webresource_client>
+- **API REST de ChEMBL** — <https://www.ebi.ac.uk/chembl/api/data/docs>
 - **scikit-learn** — Pedregosa, F. et al. (2011). **JMLR** 12:2825–2830.
 - **XGBoost** — Chen, T. & Guestrin, C. (2016). **KDD '16**:785–794.
 - **ChemProp** — <https://chemprop.readthedocs.io/>
