@@ -1,0 +1,7 @@
+{
+  "n": 7,
+  "spearman": 0.3571428571428572,
+  "pvalue": 0.431611352038328,
+  "pearson": 0.26645637343088246,
+  "nota": "pKi tabulado vs pIC50 predicho: escalas distintas, la metrica valida es el orden, no el valor absoluto"
+}

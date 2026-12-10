@@ -18,6 +18,11 @@ datos/procesados/*
 !datos/procesados/metricas_test.json
 !datos/procesados/fragmentos_top.csv
 !datos/procesados/shap_importancias.csv
+# La huella de la particion: sin ella las metricas publicadas no son verificables.
+!datos/procesados/split.json
+# Validacion externa FDA: el capitulo 7 los lee al compilar el libro.
+!datos/procesados/validacion_fda.csv
+!datos/procesados/validacion_fda.json
 
 # Figuras: las generan scripts/evaluar.py e interpretar.py. El libro no las usa
 # (los notebooks dibujan las suyas al ejecutarse), así que son salida reproducible
@@ -28,6 +33,9 @@ figuras/*
 # Modelos entrenados
 modelos/*
 !modelos/.gitkeep
+# ...salvo la ficha del modelo: hiperparametros, RMSE de CV y fecha. Pesa 400 B y
+# es lo que permite saber que modelo produjo las cifras del libro.
+!modelos/modelo_final.json
 # ...pero la ficha del modelo final si: dice que hiperparametros lo definen
 !modelos/modelo_final.json
 *.joblib

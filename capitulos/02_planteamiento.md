@@ -45,7 +45,7 @@ Formalmente:
 - **Entrada** $x$: estructura molecular (SMILES), transformada en fingerprints y descriptores.
 - **Salida** $y$: pIC50 (escala continua, típicamente entre 4 y 11).
 - **Tarea**: regresión supervisada.
-- **Objetivo real**: que el modelo generalice a **scaffolds químicos no vistos**, no solo a análogos cercanos de lo que ya conoce.
+- **Objetivo real**: que el modelo generalice a **scaffolds químicos no vistos** {cite}`bemis1996scaffold`, no solo a análogos cercanos de lo que ya conoce.
 
 ## Extensiones posibles
 

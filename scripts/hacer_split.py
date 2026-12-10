@@ -20,9 +20,13 @@ Salida: datos/procesados/split.parquet
         columnas: inchikey, scaffold, particion ('dev'|'test'), fold (0-4 o -1)
 """
 
+import hashlib
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
-from pathlib import Path
 
 SEMILLA = 42
 FRAC_TEST = 0.15
@@ -31,11 +35,27 @@ N_FOLDS = 5
 RAIZ = Path(__file__).resolve().parent.parent
 PROC = RAIZ / "datos" / "procesados"
 
-rng = np.random.default_rng(SEMILLA)
 df = pd.read_parquet(PROC / "dataset_modelado.parquet")
 print(f"dataset: {len(df)} moleculas, {df.scaffold.nunique()} scaffolds\n")
 
-tam = df.scaffold.value_counts()
+
+def recuento_estable(serie):
+    """value_counts() con los empates desempatados por nombre.
+
+    REPRODUCIBILIDAD: value_counts() solo garantiza el orden por recuento.
+    Entre scaffolds con el mismo recuento el orden lo fija la tabla hash
+    interna de pandas, que es un detalle de implementacion y cambia entre
+    versiones. Aqui 2718 de 2743 scaffolds estan empatados con algun otro
+    (1807 aparecen una sola vez), asi que ese orden decide de hecho que
+    familias caen en el test externo: sin desempate explicito, la misma
+    semilla da particiones distintas en pandas distintos, y con ellas
+    metricas distintas.
+    """
+    tam = serie.value_counts()
+    return tam.iloc[np.lexsort((tam.index.to_numpy(), -tam.to_numpy()))]
+
+
+tam = recuento_estable(df.scaffold)
 dominante = tam.index[0]
 print(f"scaffold dominante (forzado a dev): {tam.iloc[0]} cmpds")
 print(f"  {dominante}\n")
@@ -82,7 +102,7 @@ print(f"DESARROLLO   : {(~es_test).sum()} cmpds ({(~es_test).mean():.1%}), "
 
 # ------------------------------- 2. GroupKFold greedy balanceado en desarrollo
 dev = df[~es_test]
-tam_dev = dev.scaffold.value_counts()           # ya viene ordenado desc
+tam_dev = recuento_estable(dev.scaffold)        # desc, empates por nombre
 
 carga = np.zeros(N_FOLDS, dtype=int)
 asignacion = {}
@@ -114,6 +134,34 @@ print(f"\npIC50 test  : media {df[df.particion=='test'].pic50.mean():.3f}")
 print(f"pIC50 dev   : media {df[df.particion=='dev'].pic50.mean():.3f}")
 
 salida = PROC / "split.parquet"
-df[["inchikey", "molecule_chembl_id", "scaffold",
-    "particion", "fold"]].to_parquet(salida, index=False)
+part = df[["inchikey", "molecule_chembl_id", "scaffold", "particion", "fold"]]
+part.to_parquet(salida, index=False)
 print(f"\nGuardado: {salida.name}")
+
+# ------------------------------------------------------- huella de la particion
+# Las metricas publicadas solo significan algo junto a la particion que las
+# produjo. Sin esta huella no hay forma de saber si el split que tienes en disco
+# es el mismo que generó los numeros del libro: los recuentos (1139 test, 436
+# scaffolds, 1258 por fold) salen identicos aunque las moleculas sean otras, asi
+# que comparar tamaños no sirve de nada.
+clave = "\n".join(
+    f"{i}\t{p}\t{f}" for i, p, f in
+    sorted(zip(part.inchikey, part.particion, part.fold))
+)
+huella = hashlib.sha256(clave.encode()).hexdigest()
+
+ficha = {
+    "generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    "huella_sha256": huella,
+    "semilla": SEMILLA,
+    "n_moleculas": int(len(part)),
+    "n_dev": int((part.particion == "dev").sum()),
+    "n_test": int((part.particion == "test").sum()),
+    "n_scaffolds_test": int(part[part.particion == "test"].scaffold.nunique()),
+    "scaffold_dominante": dominante,
+    "fold_del_dominante": int(fold_dominante),
+    "versiones": {"pandas": pd.__version__, "numpy": np.__version__},
+}
+(PROC / "split.json").write_text(json.dumps(ficha, indent=2), encoding="utf-8")
+print(f"Huella de la particion (sha256): {huella[:16]}...")
+print(f"  anotada en split.json junto con la semilla y las versiones usadas.")

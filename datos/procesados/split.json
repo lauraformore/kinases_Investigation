@@ -1,0 +1,15 @@
+{
+  "generado": "2026-12-10T11:48:43+00:00",
+  "huella_sha256": "986ded18724cc9be0deee7caf289eac49f01a958cc389260fe6860751b31ad10",
+  "semilla": 42,
+  "n_moleculas": 7429,
+  "n_dev": 6290,
+  "n_test": 1139,
+  "n_scaffolds_test": 436,
+  "scaffold_dominante": "c1ccc(Nc2ncnc3ccccc23)cc1",
+  "fold_del_dominante": 0,
+  "versiones": {
+    "pandas": "3.1.2",
+    "numpy": "2.4.6"
+  }
+}

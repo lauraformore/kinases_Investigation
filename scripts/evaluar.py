@@ -21,6 +21,9 @@ import matplotlib.pyplot as plt
 RAIZ = Path(__file__).resolve().parent.parent
 PROC = RAIZ/"datos"/"procesados"; FIG = RAIZ/"figuras"; FIG.mkdir(exist_ok=True)
 
+SEMILLA_BOOTSTRAP = 42
+N_BOOTSTRAP = 2000
+
 X_fp = np.load(PROC/"X_fp.npy"); X_desc = pd.read_parquet(PROC/"X_desc.parquet")
 meta = pd.read_parquet(PROC/"meta.parquet")
 dev = (meta.particion == "dev").values; test = ~dev
@@ -52,6 +55,38 @@ print("METRICAS SOBRE TEST EXTERNO")
 print("=" * 50)
 for k, v in met.items():
     print(f"  {k:<28} {v:.4f}" if isinstance(v, float) else f"  {k:<28} {v}")
+
+# ------------------------------------- incertidumbre: bootstrap por scaffold
+# Un RMSE sin intervalo no se puede comparar con un umbral. Y el remuestreo
+# tiene que ser POR SCAFFOLD, no por molecula: dentro de una familia las
+# moleculas son casi gemelas y sus errores estan correlacionados, asi que
+# remuestrear moleculas sueltas trataria 1139 datos como si fueran
+# independientes y daria un intervalo artificialmente estrecho.
+scaf_test = meta.loc[test, "scaffold"].to_numpy()
+familias = np.unique(scaf_test)
+indices_por_familia = {s: np.where(scaf_test == s)[0] for s in familias}
+rng_bs = np.random.default_rng(SEMILLA_BOOTSTRAP)
+
+boot = {"RMSE": [], "R2": [], "Spearman": []}
+for _ in range(N_BOOTSTRAP):
+    elegidas = rng_bs.choice(familias, size=len(familias), replace=True)
+    idx = np.concatenate([indices_por_familia[s] for s in elegidas])
+    yb, pb = y[idx], pred[idx]
+    boot["RMSE"].append(float(np.sqrt(mean_squared_error(yb, pb))))
+    boot["R2"].append(float(r2_score(yb, pb)))
+    boot["Spearman"].append(float(spearmanr(yb, pb).statistic))
+
+print(f"\nINCERTIDUMBRE  (bootstrap por scaffold, {N_BOOTSTRAP} remuestreos,")
+print(f"                {len(familias)} familias remuestreadas con reemplazo)")
+print("=" * 50)
+met["intervalos_95"] = {}
+for k, vals in boot.items():
+    lo, hi = np.percentile(vals, [2.5, 97.5])
+    met["intervalos_95"][k] = [round(float(lo), 4), round(float(hi), 4)]
+    print(f"  {k:<10} {met[k]:.3f}   IC95% [{lo:.3f}, {hi:.3f}]   "
+          f"anchura {hi-lo:.3f}")
+print("\n  El intervalo mide cuanto dependen estas cifras de QUE familias")
+print("  cayeron en el test, no del ruido de medida.")
 
 # -------------------------------------------- dominio de aplicabilidad
 # similitud de Tanimoto al vecino mas cercano del entrenamiento
